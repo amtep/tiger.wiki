@@ -7,6 +7,6 @@ Documentation:
 
 Notes about future development:
 * [[Todo]]
-* [[Ideas]]
+* [[Ideas]] - these would be a good starting point for new contributors
 
 List of [Contributors](https://github.com/amtep/ck3-tiger/blob/main/CONTRIBUTORS.md)
