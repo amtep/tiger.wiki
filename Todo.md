@@ -11,7 +11,7 @@
 
 * Check that relation flags actually belong to the relation they are used with
 * The error output should highlight non-printing characters in the code, to bring clarity to some confusing bugs
-* The validations in [Ideas]
+* The validations in [[Ideas]]
 * Hundreds of TODO comments in the code
 
 ## Refactoring
