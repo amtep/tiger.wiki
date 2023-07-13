@@ -1,12 +1,14 @@
-Welcome to the ck3-tiger wiki!
+# Welcome to the ck3-tiger wiki!
 
-Documentation:
+## Documentation
 * [Readme](https://github.com/amtep/ck3-tiger#readme)
 * [Output filtering guide](https://github.com/amtep/ck3-tiger/blob/main/filter.md)
 * [Overview for coders](https://github.com/amtep/ck3-tiger/blob/main/CODING.md)
 
-Notes about future development. Many of these would be good starting points for new contributors.
+## Notes about future development
+Many of these would be good starting points for new contributors.
 * [[Todo]]
 * [[Ideas]]
 
-List of [Contributors](https://github.com/amtep/ck3-tiger/blob/main/CONTRIBUTORS.md)
+## Contributors
+* List of [Contributors](https://github.com/amtep/ck3-tiger/blob/main/CONTRIBUTORS.md)
