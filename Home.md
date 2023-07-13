@@ -5,8 +5,8 @@ Documentation:
 * [Output filtering guide](https://github.com/amtep/ck3-tiger/blob/main/filter.md)
 * [Overview for coders](https://github.com/amtep/ck3-tiger/blob/main/CODING.md)
 
-Notes about future development:
+Notes about future development. Many of these would be good starting points for new contributors.
 * [[Todo]]
-* [[Ideas]] - these would be a good starting point for new contributors
+* [[Ideas]]
 
 List of [Contributors](https://github.com/amtep/ck3-tiger/blob/main/CONTRIBUTORS.md)
