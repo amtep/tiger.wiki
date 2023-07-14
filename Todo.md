@@ -8,7 +8,6 @@
 * The `ObjectsEqual` datafunction can take either a function or a promote as the last in the chain
 * Do something about `;` at the end of lines in gui files. Does it break anything? If not, stop warning.
 * Smarter check for ^Z at the end of files: accept any amount of whitespace after them. But warn at untidy level. And give a much more explicit warning if there's code after the ^Z.
-* Rigorous treatment of the new `ai_army_comparison(root)` syntax. It should work with every trigger that has a `value = CompareValue`
 
 ## Features
 
