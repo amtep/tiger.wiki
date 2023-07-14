@@ -21,3 +21,9 @@ The current `_rooted` method variants for simple cases can probably stay for con
 If the Validator can take a `BV` or value as well as a block, it can be used and passed around more consistently. Instead of always matching on block or value first, the bv-handling callers can call both block-validations and value-validations and the Validator checks the ones that apply.
 
 Longer term, this might mean being able to consistently pass a Validator where there's now a Block or BV, and save the caller the effort of making its own new Validator. (Big problem here: the borrow checker doesn't like taking the data reference from a mutable Validator)
+
+## Refactor: validate by default
+
+Currently there are `field_value` and `field_block` methods that don't validate, and `field_validated_value` and `field_validated_block` ones that do. This should be turned around, so that *un*validated usage gets called out. In addition, `field_value` currently returns its token and lets the caller do what it wants with that, which is different behavior from all the other validation functions. Users should instead use the callback variant, which is what makes this a big project because there are so many `field_value` calls.. It's related to the project above, because the validated version of field_value could then use a Validator in its callback too.
+
+End result would be that gripping for field_unvalidated will yield a nice todo list.
