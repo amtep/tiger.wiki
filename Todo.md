@@ -5,7 +5,6 @@
 ## False positives
 
 * Stop warning about = in gui files (with blocks and blockoverrides etc) because it seems to simply work. Make sure the templates are processes either way.
-* The `ObjectsEqual` datafunction can take either a function or a promote as the last in the chain
 * Do something about `;` at the end of lines in gui files. Does it break anything? If not, stop warning.
 * Smarter check for ^Z at the end of files: accept any amount of whitespace after them. But warn at untidy level. And give a much more explicit warning if there's code after the ^Z.
 
