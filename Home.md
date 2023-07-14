@@ -6,9 +6,10 @@
 * [Overview for coders](https://github.com/amtep/ck3-tiger/blob/main/CODING.md)
 
 ## Notes about future development
-Many of these would be good starting points for new contributors.
+Many of the Todo and Ideas items would be good starting points for new contributors.
 * [[Todo]]
 * [[Ideas]]
+* [[Big plans]]
 
 ## Contributors
 * List of [Contributors](https://github.com/amtep/ck3-tiger/blob/main/CONTRIBUTORS.md)
