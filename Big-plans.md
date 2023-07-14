@@ -43,4 +43,4 @@ Big problem here: the borrow checker doesn't like taking the data reference from
 
 Currently there are `field_value` and `field_block` methods that don't validate, and `field_validated_value` and `field_validated_block` ones that do. This should be turned around, so that *un*validated usage gets called out. In addition, `field_value` currently returns its token and lets the caller do what it wants with that, which is different behavior from all the other validation functions. Users should instead use the callback variant, which is what makes this a big project because there are so many `field_value` calls.. It's related to the project above, because the validated version of field_value could then use a Validator in its callback too.
 
-End result would be that gripping for field_unvalidated will yield a nice todo list.
+End result would be that grepping for field_unvalidated will yield a nice todo list.
