@@ -10,7 +10,7 @@ It would be nice if tiger could integrate with an IDE to provide its error messa
 
 * And of course support for the language server protocol.
 
-# New parsers
+## New parsers
 
 The pdxfile parser is currently the slowest part of the code, followed by the localization parser. It probably spends most of its time skipping spaces. Rewriting it for speed could be helpful. Some ideas:
 
