@@ -16,13 +16,20 @@ Currently the way ScopeContexts are created and supplied to the validator is ad-
 
 The current `_rooted` method variants for simple cases can probably stay for convenience.
 
-## Validator for values as well as blocks
+## Validator refactorings
+
+### Validator for values as well as blocks
 
 If the Validator can take a `BV` or value as well as a block, it can be used and passed around more consistently. Instead of always matching on block or value first, the bv-handling callers can call both block-validations and value-validations and the Validator checks the ones that apply.
 
-Longer term, this might mean being able to consistently pass a Validator where there's now a Block or BV, and save the caller the effort of making its own new Validator. (Big problem here: the borrow checker doesn't like taking the data reference from a mutable Validator)
+### Pass a single Validator instead of key, block, data
 
-## Refactor: validate by default
+Currently there's a mix of fields that pass "key" and ones that don't, and the data parameter is useless for half the callers. Consistently passing a Validator that contains accessible references to key, block, and data (or plentiful convenience methods) will shorten a lot of code.
+It will also save the caller the effort of making its own Validator for every field.
+
+Big problem here: the borrow checker doesn't like taking the data reference from a mutable Validator. It will help if all the methods that currently return references to tokens from inside the validator are restructured to be callbacks instead. That way, there won't be so many issues with holding "borrowed data" from the Validator,
+
+### Validate by default
 
 Currently there are `field_value` and `field_block` methods that don't validate, and `field_validated_value` and `field_validated_block` ones that do. This should be turned around, so that *un*validated usage gets called out. In addition, `field_value` currently returns its token and lets the caller do what it wants with that, which is different behavior from all the other validation functions. Users should instead use the callback variant, which is what makes this a big project because there are so many `field_value` calls.. It's related to the project above, because the validated version of field_value could then use a Validator in its callback too.
 
