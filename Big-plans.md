@@ -18,6 +18,8 @@ The pdxfile parser is currently the slowest part of the code, followed by the lo
 * get rid of the places where an id is built up char by char, and construct it more efficiently.
 * speed up macro re-parsing by keeping a preparsed token stream and intelligently inserting the macro arguments. Perhaps re-parse only the lines containing macro parameters.
 
+A complete rewrite could be done with something like `nom` but I don't know if it will be any faster, given the need to collect `Loc` information for everything.
+
 ## Standardizing `ScopeContext` creation
 
 Currently the way ScopeContexts are created and supplied to the validator is ad-hoc, and the "key" used to explain the scope context to the reader is mostly based on what's convenient. It would be nice to standardize this. One way is to define a `ScopeContextCreator` callback type, which takes a `key` token and returns a `ScopeContext`. The caller could actually use or ignore the key as it pleases; the creator function can be a closure that takes information from the caller's variables.
