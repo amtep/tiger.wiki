@@ -1,6 +1,6 @@
 ## Bugs
 
-* No bugs!
+* @values can be declared inside nested blocks and should still work
 
 ## False positives
 
