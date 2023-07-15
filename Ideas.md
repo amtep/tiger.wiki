@@ -11,10 +11,6 @@ Ideas for potential checks
 * Also warn if a modifier has triggers but no `add` or `factor`
 
 ## Advice
-* for `current_date >= 1200.1.1` suggest `current_year >= 1200`
-* for `current_date < 1201.1.1` suggest `current_year < 1200`
-* for both in one block, suggest current_year = 1200
-* keep in mind that in empty scope, current_year doesn't work
 * `50 = 0` in random_list is invalid, suggest `50 = {}` instead
 * when a target is invalid, check if the user forgot to put a `faith:` or `culture:` prefix
 * sometimes you want an `any_` list with empty trigger. User might try `any_... = yes`, but it should be `any_... = {}`
