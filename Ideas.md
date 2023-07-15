@@ -9,7 +9,6 @@ Ideas for potential checks
 * There are now a bunch of scopes that have "Execute Effects: no" in `event_scopes.log`. Check that those aren't used in effects (especially including the `set_variable` effect).
 * Warn if a script value has if blocks or iterators that end up not changing anything about the value (that is, there's no `add` statement or similar)
 * Also warn if a modifier has triggers but no `add` or `factor`
-* With traits, `random_creation` and `birth_chance` are only for `genetic = yes`
 
 ## Advice
 * for `current_date >= 1200.1.1` suggest `current_year >= 1200`
