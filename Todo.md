@@ -4,7 +4,6 @@
 
 ## False positives
 
-* Stop warning about = in gui files (with blocks and blockoverrides etc) because it seems to simply work.
 * Do something about `;` at the end of lines in gui files. Does it break anything? If not, stop warning.
 
 
