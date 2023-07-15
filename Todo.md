@@ -15,6 +15,5 @@
 
 ## Refactoring
 
-* The `munch_data_types.py` script has an ever-growing list of overrides. It should instead be smart enough to parse the existing Rust tables and only add/remove the functions that changed. That way, the overrides can be done directly in Rust code.
 
 
