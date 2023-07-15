@@ -14,7 +14,7 @@ It would be nice if tiger could integrate with an IDE to provide its error messa
 
 The pdxfile parser is currently the slowest part of the code, followed by the localization parser. It probably spends most of its time skipping spaces. Rewriting it for speed could be helpful. Some ideas:
 
-* skip the utf-8 decoding and operate on byte streams. Utf-8 decoding can be done when it's time to make Tokens.
+* skip the utf-8 decoding and operate on byte streams. Utf-8 decoding can be done when it's time to make Tokens. (This is made difficult by the need to track Loc.column)
 * get rid of the places where an id is built up char by char, and construct it more efficiently. (This is made difficult by the fact that the input stream can consist of multiple tokens)
 * speed up macro re-parsing by keeping a preparsed token stream and intelligently inserting the macro arguments. Perhaps re-parse only the lines containing macro parameters.
 
