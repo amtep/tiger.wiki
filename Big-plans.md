@@ -48,3 +48,7 @@ End result would be that grepping for field_unvalidated will yield a nice todo l
 ## Scope validation in localization
 
 Currently the localization and datatype validators accept anything that looks like a named scope. For locs where the scope context is known, it would be nice to validate these.
+
+## Automated tests
+
+There aren't any working tests right now. I just test stuff on the base game's files. Now that the error reporting module collects its reports before printing, it would be nice to write tests that can look at those reports. The old ones relied on parsing the output, which was very fragile.
