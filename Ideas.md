@@ -9,6 +9,8 @@ Ideas for potential checks
 * There are now a bunch of scopes that have "Execute Effects: no" in `event_scopes.log`. Check that those aren't used in effects (especially including the `set_variable` effect).
 * Warn if a script value has if blocks or iterators that end up not changing anything about the value (that is, there's no `add` statement or similar)
 * Also warn if a modifier has triggers but no `add` or `factor`
+* Warn about trying to override individual events
+* Warn about reusing phase names in struggles
 
 ## Advice
 * `50 = 0` in random_list is invalid, suggest `50 = {}` instead
