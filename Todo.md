@@ -1,7 +1,5 @@
 ## Bugs
 
-* @values can be declared inside nested blocks and should still work
-
 ## False positives
 
 * Do something about `;` at the end of lines in gui files. Does it break anything? If not, stop warning.
