@@ -70,4 +70,4 @@ A short description of the role of this location in the error report. Can be `nu
 
 ### "line"
 
-The contents of the line from the file.
+The contents of the line from the file. Can be `null` if the report is for the whole file.
