@@ -54,11 +54,11 @@ The full path to the file, suitable for opening it.
 
 ### "linenr"
 
-The line number within the file, starting at 1. Can be `null` if the report is for the whole file.
+The line number within the file, starting at 1. Will be `null` if the report is for the whole file.
 
 ### "column"
 
-The column position within the line, starting at 1, and counting UTF-8 code points. Can be `null` if the report is for the whole file.
+The column position within the line, starting at 1, and counting UTF-8 code points. will be `null` if the report is for the whole file.
 
 ### "length"
 
@@ -70,4 +70,4 @@ A short description of the role of this location in the error report. Can be `nu
 
 ### "line"
 
-The contents of the line from the file. Can be `null` if the report is for the whole file.
+The contents of the line from the file. Can be `null` if the report is for the whole file, or if there was some error in fetching the line from the file.
