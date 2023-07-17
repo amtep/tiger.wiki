@@ -1,6 +1,6 @@
 # JSON output
 
-JSON output is activated with the `--json` command-line flag. It allows each machine-reading of the generated reports.
+JSON output is activated with the `--json` command-line flag. It allows easy machine-reading of the generated reports.
 
 Each report is emitted as a single JSON dictionary containing these values:
 
