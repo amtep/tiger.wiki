@@ -18,9 +18,9 @@ Severity is the potential impact of a problem. The severity levels may still cha
 
 Confidence is how sure the validator is of this problem. The confidence levels may still change, but right now they are these, in order of increasing confidence:
 
-* "weak" for likely false positives
-* "reasonable" for most messages
-* "strong" for confidence that the problem is real
+* "weak" for likely false positives.
+* "reasonable" for most messages.
+* "strong" for confidence that the problem is real.
 
 ## "key"
 
