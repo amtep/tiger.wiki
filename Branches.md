@@ -8,6 +8,14 @@ Unfortunately this mostly finds false positives, because of cases like a list of
 
 Before this can be merged, `ScopeContext` will have to be smarter about deliberately multi-typed lists, or else get some special case handling for the `LandedTitle` subtypes.
 
+## `new-lexer`
+
+This branch aims to replace the pdxfile parser by a two-stage system, a lexer followed by a parser. The hope is that this improves performance by optimizing the lexer for lexing, and specializing it for the macro and non-macro cases. The lexer code is written, but the parser needs to be adapted to use it.
+
+The current design writes all the lexer tokens to a Vec before handing it to the parser. If that's slow, implementing the lexer as an iterator is an alternative to try.
+
+Before this can be merged, the parser part needs to be implemented and it needs to be verified that performance is improved (or at least not impacted).
+
 ## `scope-context-maker`
 
 This branch is an experiment for making it easier to base `ScopeContext` on a field's key. It involves passing a closure instead of a `&mut ScopeContext` to the `Validator` functions. However, to keep the number of functions from exploding, it adds a `ScopeContextMaker` trait that can take either such a closure, or an `&mut ScopeContext`, or a `Scopes` for the same function, and it either makes a new `ScopeContext` or passes down the received one.
