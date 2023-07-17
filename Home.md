@@ -10,6 +10,7 @@ Many of the Todo and Ideas items would be good starting points for new contribut
 * [[Todo]]
 * [[Ideas]]
 * [[Big plans]]
+* [[Branches]]
 
 ## Contributors
 * List of [Contributors](https://github.com/amtep/ck3-tiger/blob/main/CONTRIBUTORS.md)
