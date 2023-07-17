@@ -1,4 +1,4 @@
-There are some development branches that weren't merged yet because of various problems.
+These are some development branches that weren't merged yet because of various problems.
 
 ## `different-titles`
 
