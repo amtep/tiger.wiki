@@ -30,6 +30,8 @@ This branch implements global table storage for the strings used by `Token`, so 
 
 Unfortunately it makes the program slower instead. Possibly because of the global lock around the string table? Or maybe the work of copying the strings into the string table. It might help to make some abuses that make `Token` hold entire files go away.
 
+The `new-lexer` branch may end up making this branch faster too, by allowing the whole file to be put into the string table and then constructing Tokens as `&'static str` into that file.
+
 Before this can be merged, it needs to be optimized so that it's actually faster.
 
 ## `test-windows`
