@@ -16,6 +16,7 @@ Ideas for potential checks
 * `50 = 0` in random_list is invalid, suggest `50 = {}` instead
 * when a target is invalid, check if the user forgot to put a `faith:` or `culture:` prefix
 * sometimes you want an `any_` list with empty trigger. User might try `any_... = yes`, but it should be `any_... = {}`
+* when an animation is not found, suggest a scripted_animation if it is available, and vice versa
 
 ## GUI
 * ck3 crashes if you have multiple objects with `resizeparent` in one parent
