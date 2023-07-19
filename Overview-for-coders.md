@@ -1,3 +1,5 @@
+See also [[Coding style]]
+
 # Core concepts and terminology
 
 ## `Token` and `Loc`
