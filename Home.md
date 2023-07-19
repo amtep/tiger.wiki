@@ -5,6 +5,7 @@
 * [Output filtering guide](https://github.com/amtep/ck3-tiger/blob/main/filter.md)
 * [[JSON output format]]
 * [[Overview for coders]]
+* [[Coding style]]
 
 ## Notes about future development
 Many of the Todo and Ideas items would be good starting points for new contributors.
