@@ -62,7 +62,7 @@ The column position within the line, starting at 1, and counting UTF-8 code poin
 
 ### "length"
 
-The length of the item being pointed at, in UTF-8 code points. Can be used for highlighting the whole item. Currently it's often just 1, though.
+The length of the item being pointed at, in UTF-8 code points. Can be used for highlighting the whole item. Can be `null` if the length is not known.
 
 ### "tag"
 
