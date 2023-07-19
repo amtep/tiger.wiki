@@ -37,6 +37,8 @@ If the Validator can take a `BV` or value as well as a block, it can be used and
 Currently there's a mix of fields that pass "key" and ones that don't, and the data parameter is useless for half the callers. Consistently passing a Validator that contains accessible references to key, block, and data (or plentiful convenience methods) will shorten a lot of code.
 It will also save the caller the effort of making its own Validator for every field.
 
+This would be even more useful now, since there is also the max_severity field that would ideally be passed down to each Validator.
+
 Big problem here: the borrow checker doesn't like taking the data reference from a mutable Validator. It will help if all the methods that currently return references to tokens from inside the validator are restructured to be callbacks instead. That way, there won't be so many issues with holding "borrowed data" from the Validator,
 
 ### Validate by default
