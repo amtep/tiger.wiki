@@ -20,6 +20,14 @@ The pdxfile parser is currently the slowest part of the code, followed by the lo
 
 A complete rewrite could be done with something like `nom` but I don't know if it will be any faster, given the need to collect `Loc` information for everything.
 
+## Passing scopes from events and on_actions through to the events and on_actions they trigger
+
+It would be nice to be able to validate events and on_actions with strict scopes. This might be possible if the "call graph" between them were traced. Unfortunately the possibilty of loops in the call graph make this difficult.
+
+Starting from the known called-from-code locations might make this easier. Even if there is a loop, the first time through that loop should be possible with just the scopes that you get when starting from such a location.
+
+Reporting errors will be complicated if we want it to make sense to the user. "This scope might not exist if the event if called in a chain from on_action_something to event.52 to event.7 to this event"...
+
 ## Checking variable type consistency
 
 While it would mean some mistaken reports, it would be nice to check that a variable with a certain name has the same scope type whenever you use that name.
