@@ -2,6 +2,7 @@
 
 * Apply --no-color right away, as well as after reading the config file, in order to make sure that errors in the .mod file are reported without color.
 * Don't require capitalization for severity and confidence in the config file
+* .mod file optional bom
 
 ## False positives
 
