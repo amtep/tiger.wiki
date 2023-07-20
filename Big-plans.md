@@ -20,6 +20,14 @@ The pdxfile parser is currently the slowest part of the code, followed by the lo
 
 A complete rewrite could be done with something like `nom` but I don't know if it will be any faster, given the need to collect `Loc` information for everything.
 
+## Checking variable type consistency
+
+While it would mean some mistaken reports, it would be nice to check that a variable with a certain name has the same scope type whenever you use that name.
+
+It may have to be done by subjecting variables to a deduction system similar to `ScopeContext`, and then maybe rerunning the whole validator several times until the deductions stabilize.
+
+There would definitely have to be an override option in the config if this is done. Maybe even some heuristics, for example that a variable named "target" can be multiple types.
+
 ## Standardizing `ScopeContext` creation
 
 Currently the way ScopeContexts are created and supplied to the validator is ad-hoc, and the "key" used to explain the scope context to the reader is mostly based on what's convenient. It would be nice to standardize this. One way is to define a `ScopeContextCreator` callback type, which takes a `key` token and returns a `ScopeContext`. The caller could actually use or ignore the key as it pleases; the creator function can be a closure that takes information from the caller's variables.
