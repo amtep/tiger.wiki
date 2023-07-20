@@ -1,5 +1,7 @@
 ## Bugs
 
+* Apply --no-color right away, as well as after reading the config file, in order to make sure that errors in the .mod file are reported without color.
+
 ## False positives
 
 * When evaluating game concepts with `|E`, look inside `SelectLocalization` and `Select_CString` to figure out the game concept when needed.
