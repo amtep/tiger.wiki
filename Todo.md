@@ -4,7 +4,6 @@
 
 * When evaluating game concepts with `|E`, look inside `SelectLocalization` and `Select_CString` to figure out the game concept when needed.
 * Special warning for scripted effects and triggers named after common keywords, and ignore them rather than warning about every `if` in the mod.
-* Verify whether `1000.10.10.` (with the extra dot) is accepted by the game. Either way, try to say "invalid date" instead of "unknown field" about dates in the history files.
 
 ## Features
 
