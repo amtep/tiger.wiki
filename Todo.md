@@ -1,7 +1,6 @@
 ## Bugs
 
 * .mod file optional bom
-* `portrait_modifier_overrides` in character history goes inside `portrait_override`
 
 ## False positives
 
