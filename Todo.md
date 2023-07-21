@@ -1,6 +1,5 @@
 ## Bugs
 
-* Don't require capitalization for severity and confidence in the config file
 * .mod file optional bom
 * `portrait_modifier_overrides` in character history goes inside `portrait_override`
 
