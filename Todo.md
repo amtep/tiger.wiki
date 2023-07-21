@@ -1,7 +1,5 @@
 ## Bugs
 
-* .mod file optional bom
-
 ## False positives
 
 * When evaluating game concepts with `|E`, look inside `SelectLocalization` and `Select_CString` to figure out the game concept when needed.
