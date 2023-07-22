@@ -8,7 +8,6 @@
 ## Features
 
 * The `validation` errorkey is overused, and more specific errorkeys should be broken off from it. One candidate is "structure" for when a value is encountered instead of a block or vice versa.
-* When saying a named scope does not exist, list the names of the available ones (if not too many)
 * Make some scope types derived directly from a scope's name, so that for example `scope:activity` is always expected to be an activity.
 * Check that relation flags actually belong to the relation they are used with
 * The validations in [[Ideas]]
