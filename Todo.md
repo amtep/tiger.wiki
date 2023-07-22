@@ -3,7 +3,7 @@
 ## False positives
 
 * When evaluating game concepts with `|E`, look inside `SelectLocalization` and `Select_CString` to figure out the game concept when needed.
-* Special warning for scripted effects and triggers named after common keywords, and ignore them rather than warning about every `if` in the mod.
+
 
 ## Features
 
