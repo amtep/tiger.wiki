@@ -2,12 +2,12 @@
 
 ## False positives
 
-* Handle `[ ]` inside #markup in localization
 * When evaluating game concepts with `|E`, look inside `SelectLocalization` and `Select_CString` to figure out the game concept when needed.
 
 
 ## Features
 
+* Make load_mod config option work with Vic3
 * The `validation` errorkey is overused, and more specific errorkeys should be broken off from it. One candidate is "structure" for when a value is encountered instead of a block or vice versa.
 * Make some scope types derived directly from a scope's name, so that for example `scope:activity` is always expected to be an activity.
 * Check that relation flags actually belong to the relation they are used with
