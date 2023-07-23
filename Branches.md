@@ -12,7 +12,9 @@ Before this can be merged, `ScopeContext` will have to be smarter about delibera
 
 This branch aims to replace the pdxfile parser by a two-stage system, a lexer followed by a parser. The hope is that this improves performance by optimizing the lexer for lexing, and specializing it for the macro and non-macro cases. The lexer code is written, but the parser needs to be adapted to use it.
 
-The current design writes all the lexer tokens to a Vec before handing it to the parser. If that's slow, implementing the lexer as an iterator is an alternative to try.
+~~The current design writes all the lexer tokens to a Vec before handing it to the parser. If that's slow, implementing the lexer as an iterator is an alternative to try.~~
+
+The new lexer should probably be reworked to call functions directly in the parser, like the current lex loop does.
 
 Before this can be merged, the parser part needs to be implemented and it needs to be verified that performance is improved (or at least not impacted).
 
