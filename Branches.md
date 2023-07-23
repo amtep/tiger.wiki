@@ -26,16 +26,6 @@ Unfortunately I haven't found a way to make this work with the type system. I tr
 
 Before this can be merged, I need a solution to the types problem.
 
-## `stringtable`
-
-This branch implements global table storage for the strings used by `Token`, so that `Token` itself contains only a `&static str`. This should make it smaller and faster, because there's no `String` to clone when cloning the `Token`. In the future, this can also lighten the load of `to_lowercase` by storing a lowercased `&static str` next to the main one.
-
-Unfortunately it makes the program slower instead. Possibly because of the global lock around the string table? Or maybe the work of copying the strings into the string table. It might help to make some abuses that make `Token` hold entire files go away.
-
-The `new-lexer` branch may end up making this branch faster too, by allowing the whole file to be put into the string table and then constructing Tokens as `&'static str` into that file.
-
-Before this can be merged, it needs to be optimized so that it's actually faster.
-
 ## `test-windows`
 
 This branch is not meant for merging. It is used by `.github/workflows/test-windows.yml` to make builds for Windows, so that they can be tested by contributors before a release is made.
