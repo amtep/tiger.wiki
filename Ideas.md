@@ -10,6 +10,7 @@ Ideas for potential checks
 * Warn if a modifier has triggers but no `add` or `factor`
 * Warn about trying to override individual events
 * Warn about reusing phase names in struggles
+* Verify for exactly which iterators even_if_dead works, and warn about the rest
 
 ## Advice
 * `50 = 0` in random_list is invalid, suggest `50 = {}` instead
