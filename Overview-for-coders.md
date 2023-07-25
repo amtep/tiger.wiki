@@ -19,7 +19,7 @@ Two tokens compare equal if their strings are equal, regardless of their locs.
 
 ## Integers and Numbers and `CFixedPoint`
 
-"Number" generally means a Pdx fixed-point value, represented in the validator as `f64`. The fixed-point quantity is really a 64-bit value scaled up by 100,000. This gives it 5 decimals and about 47 bits of precision in the integral part. These properties mean that the `f64` representation is lossy, but that hasn't caused problems so far.
+"Number" generally means a Pdx fixed-point value, represented in the validator as `f64`. The fixed-point quantity is really a 64-bit value scaled down by a factor of 100,000. This gives it 5 decimals and about 47 bits of precision in the integral part. These properties mean that the `f64` representation is lossy, but that hasn't caused problems so far.
 
 Numbers with more precision than that are called `precise_number` and are rarely used. They mostly show up in the `gfx` parts of the script. They are also represented as `f64` in the validator; the difference is in the checks done on the numeric literal in the script.
 
