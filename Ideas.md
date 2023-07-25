@@ -11,6 +11,7 @@ Ideas for potential checks
 * Warn about trying to override individual events
 * Warn about reusing phase names in struggles
 * Verify for exactly which iterators even_if_dead works, and warn about the rest
+* Mark province ids that are not represented on provinces.png, and warn if their prov ids are used
 
 ## Advice
 * `50 = 0` in random_list is invalid, suggest `50 = {}` instead
