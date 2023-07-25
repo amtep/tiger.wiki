@@ -47,3 +47,4 @@ Ideas for potential checks
 ## Crashes
 * If you try to use scripted triggers in music files it will crash on startup
 * scripted_triggers in the dynasty legacy tracks too, though individual perks are fine
+* Sometimes the error.log complains about not being able to generate a default coa for a title or a dynasty due to missing information. It doesn't mention that this is also a crashing bug. Would be nice if tiger can catch it.
