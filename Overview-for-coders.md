@@ -83,6 +83,10 @@ Values (and sometimes keys) can be converted into numbers or dates if they are v
 
 **TODO**
 
+## Datatypes
+
+**TODO**
+
 ## Items
 
 Pdx script defines a huge variety of different kinds of database items: faiths, landed titles, characters, buildings, coats of arms, and a hundred more.
@@ -98,4 +102,20 @@ Because of the name of the enum, the code does not make much distinction between
 
 # Parsing, loading and validation
 
-**TODO**
+The overall execution of the validator is controlled by the `Everything` type, which also stores all the loaded data. Execution is in two main phases: loading and validation.
+
+## Loading
+
+In the loading phase, `Everything` is mutable and every validator in the `data` modules sees only part of `Everything`. (Usually this is the `database` field, which loads all the `Item` types that don't have specialized handlers).
+
+The loading phase parses (nearly) all the script files of the base game and the mod, and saves them as `key` and `block` pairs. (Types `Token` and `Block` respectively; see above for what those are). The loading phase does minimal validation; generally, only the validation that's necessary to warn about things that can't be loaded, before they are thrown away.
+
+The loading phase relies heavily on the parsers in the `parse` module. It runs parsers in parallel in different threads as much as possible, which is apparently not very much (parallellization efficiency rarely goes over 3 cores). This deficiency still needs to be investigated. Actually adding items to the loaded data is done sequentially, because the logic of which items override which other items needs to be respected.
+
+## Validation
+
+In the validation phase, `Everything` is immutable and a reference to it is passed to every validation function. This phase is when crosschecking is done: every item's references to other items are checked to see if the other items exist.
+
+Validation relies heavily on the `Validator` type, which is a type that wraps around a `Block` and performs a variety of checks on it (driven by the caller), and at the end warns about any parts of the `Block` that were not validated in this process.
+
+Validation of localization is done in a specialized handler (in `data::localization`). Localization is validated both independently by this validator for all localization keys, and also in response to calls from other validators which want to evaluate a specific localization string in their own scope context. Localization can use information from the scope that is displaying the localized string, so validating a localization string in this scope context can generate more accurate warnings. Note that this means many localization strings get validated multiple times in different contexts, which is ok because the error module does deduplication of messages.
