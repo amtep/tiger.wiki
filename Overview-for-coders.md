@@ -17,6 +17,14 @@ ral value, of a piece of script. This occurs mostly in macro processing.
 
 Two tokens compare equal if their strings are equal, regardless of their locs.
 
+## Integers and Numbers and `CFixedPoint`
+
+"Number" generally means a Pdx fixed-point value, represented in the validator as `f64`. The fixed-point quantity is really a 64-bit value scaled up by 100,000. This gives it 5 decimals and about 47 bits of precision in the integral part. These properties mean that the `f64` representation is lossy, but that hasn't caused problems so far.
+
+Numbers with more precision than that are called `precise_number` and are rarely used. They mostly show up in the `gfx` parts of the script. They are also represented as `f64` in the validator; the difference is in the checks done on the numeric literal in the script.
+
+"Number" is often contrasted with "integer" in the code. Integer is usually also a Pdx fixed-point value, just one that is constrained to be a whole number. "Numeric" and "integer" are contrasted in a similar way.
+
 ## Pdx script
 
 Pdx script is what's in nearly all the `.txt` files in the game.
