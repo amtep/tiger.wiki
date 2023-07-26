@@ -2,9 +2,6 @@
 
 ## False positives
 
-* When evaluating game concepts with `|E`, look inside `SelectLocalization` and `Select_CString` to figure out the game concept when needed.
-
-
 ## Features
 
 * Make load_mod config option work with Vic3
