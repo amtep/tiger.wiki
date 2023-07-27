@@ -20,6 +20,18 @@ The pdxfile parser is currently the slowest part of the code, followed by the lo
 
 A complete rewrite could be done with something like `nom` but I don't know if it will be any faster, given the need to collect `Loc` information for everything.
 
+## Allowing ck3 and vic3 features to be turned on at the same time
+
+This is needed to get `cargo doc` to work in a useful way. Otherwise you get two sets of docs, with subtle variations depending on the feature.
+
+Technically it's only necessary that the lib compiles with both features on, not that it works right. It would be nice if it also works right, though.
+
+Implementation will probably be that `Everything::new` gets a `Game` parameter, supplied by the executables, and `Game` is constructed in such a way that it can be optimized away completely if only one feature is enabled. This way the code that needs to know which game it is can do `data.is_ck3()` or `data.is_vic3()`. It may mean passing `data` to some places where it isn't passed yet.
+
+The types `Scopes` and `Item` will also need to be combined. Both of them can have a "generic" section and then a section per game. `Scopes` should probably get overlapping bitfields in order to avoid growing to u128. The variants should all be marked with `cfg` so that building with only one feature enabled serves as a check that none of the variants for one game have leaked into the other game.
+
+The table lookups will need to have the lookup code separated from the actual tables, so that the lookup code can determine which game it is before selecting which table to look in.
+
 ## Passing scopes from events and on_actions through to the events and on_actions they trigger
 
 It would be nice to be able to validate events and on_actions with strict scopes. This might be possible if the "call graph" between them were traced. Unfortunately the possibilty of loops in the call graph make this difficult.
