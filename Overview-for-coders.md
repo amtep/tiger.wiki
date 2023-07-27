@@ -85,7 +85,15 @@ Values (and sometimes keys) can be converted into numbers or dates if they are v
 
 ## Datatypes
 
-**TODO**
+The datatype language is the code between `[ ]` in localization and gui files. It consists of sections (called *codes* by tiger) separated by `.` where each section can also have arguments between `( )`. The arguments can then contain literals between `' '` or other datatype codes.
+
+The game engine makes a strict distinction between *promotes* and *functions*. Functions can be used to end code chains and they return a value. Promotes are used in the codes leading up to the function. Often there are promotes and functions with the same names.
+
+The datatype language has hundreds of types, some of which correspond to scope types or to basic values such as `CString` or `int32`. Most of the types are rarely used and refer to specific gui windows and similar stuff. The numbers from script are usually the `CFixedPoint` type.
+
+The datatype code in localization values is often evaluated in a scope context, which allows it to refer to named scopes provided by that context. It's often not clear what the context is for a particular key.
+
+A code chain must start with a *global* promote or function, which is one that does not expect a datatype as input. Every following promote or function is defined to operate on a particular datatype provided by the previous code in the chain, and a promote will return a datatype for the next code to use while a function will return a datatype to be inclined in the localization or used as argument to a calling code.
 
 ## Items
 
