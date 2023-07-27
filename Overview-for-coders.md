@@ -93,7 +93,7 @@ The datatype language has hundreds of types, some of which correspond to scope t
 
 The datatype code in localization values is often evaluated in a scope context, which allows it to refer to named scopes provided by that context. It's often not clear what the context is for a particular key.
 
-A code chain must start with a *global* promote or function, which is one that does not expect a datatype as input. Every following promote or function is defined to operate on a particular datatype provided by the previous code in the chain, and a promote will return a datatype for the next code to use while a function will return a datatype to be inclined in the localization or used as argument to a calling code.
+A code chain must start with a *global* promote or function, which is one that does not expect a datatype as input. Every following promote or function is defined to operate on a particular datatype provided by the previous code in the chain, and a promote will return a datatype for the next code to use while a function will return a datatype to be inlined in the localization or used as argument to a calling code.
 
 ## Items
 
