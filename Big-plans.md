@@ -32,6 +32,8 @@ The types `Scopes` and `Item` will also need to be combined. Both of them can ha
 
 The table lookups will need to have the lookup code separated from the actual tables, so that the lookup code can determine which game it is before selecting which table to look in.
 
+The hardest part, though, will be the `Datatype` enum. It has hundreds of variants, and is automatically generated for each game. Combining that into one big list will be challenging, especially considering the amount of overlap in names. One option is to have a top-level `Datatype` enum with `Ck3` and `Vic3` variants, where each variant takes an enum specialized for each game. It will be verbose. But the main drawback will be that there's no easy way to refer to generic types such as CString or int32. It may be necessary to change the automatic generation so that it is aware of these generic types and leaves them out of the game-specific variants.
+
 ## Passing scopes from events and on_actions through to the events and on_actions they trigger
 
 It would be nice to be able to validate events and on_actions with strict scopes. This might be possible if the "call graph" between them were traced. Unfortunately the possibilty of loops in the call graph make this difficult.
