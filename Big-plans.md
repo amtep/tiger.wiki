@@ -38,7 +38,7 @@ It would be nice to be able to validate events and on_actions with strict scopes
 
 Starting from the known called-from-code locations might make this easier. Even if there is a loop, the first time through that loop should be possible with just the scopes that you get when starting from such a location.
 
-Reporting errors will be complicated if we want it to make sense to the user. "This scope might not exist if the event if called in a chain from on_action_something to event.52 to event.7 to this event"...
+Reporting errors will be complicated if we want it to make sense to the user. "This scope might not exist if the event is called in a chain from on_action_something to event.52 to event.7 to this event"... Maybe the chain back can be recorded in the ScopeContext.
 
 ## Checking variable type consistency
 
