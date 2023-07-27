@@ -95,6 +95,8 @@ The datatype code in localization values is often evaluated in a scope context, 
 
 A code chain must start with a "global" promote or function, which is one that does not expect a datatype as input. Every following promote or function is defined to operate on a particular datatype provided by the previous code in the chain, and a promote will return a datatype for the next code to use while a function will return a datatype to be inlined in the localization or used as argument to a calling code.
 
+Because the logfiles from which we got the datatype information often leave out type information, we have a `Datatype::Unknown` to represent that lack of knowledge. `Datatype::Unknown` is considered compatible with every other datatype. There's an ongoing process of gradually testing and filling in the types of the arguments and return values.
+
 ## Items
 
 Pdx script defines a huge variety of different kinds of database items: faiths, landed titles, characters, buildings, coats of arms, and a hundred more.
