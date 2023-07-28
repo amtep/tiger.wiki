@@ -12,6 +12,7 @@ Ideas for potential checks
 * Warn about reusing phase names in struggles
 * Verify for exactly which iterators even_if_dead works, and warn about the rest
 * Mark province ids that are not represented on provinces.png, and warn if their prov ids are used
+* Warn about if/else_if sequences where the limit blocks are identical, or where the effects are identical
 
 ## Advice
 * `50 = 0` in random_list is invalid, suggest `50 = {}` instead
