@@ -20,6 +20,8 @@ The pdxfile parser is currently the slowest part of the code, followed by the lo
 
 A complete rewrite could be done with something like `nom` but I don't know if it will be any faster, given the need to collect `Loc` information for everything.
 
+An alternative would be to skip the parsing step and cache a serialization of the results, and deserialize that if the file hasn't changed. Deserializing is probably faster than parsing.
+
 ## Allowing ck3 and vic3 features to be turned on at the same time
 
 This is needed to get `cargo doc` to work in a useful way. Otherwise you get two sets of docs, with subtle variations depending on the feature.
