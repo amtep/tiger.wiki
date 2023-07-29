@@ -30,7 +30,7 @@ Each contains a binary and depends on the feature it needs.
 
 The code should be buildable with each feature without emitting warnings. This can sometimes involve silencing warnings with `#[allow(...)]` attributes in the code.
 
-There is ongoing work to make the features additive after all, in order to make `cargo doc` work right.
+**NOTE:** There is ongoing work to make the features additive after all, in order to make "cargo doc" work right.
 It means you can no longer rely on the features to decide which game's logic to apply.
 To support correct operation when there is more than one feature defined, there is the `Game` type, with some functions to query which game is being validated.
 You will often have to do *both* a `#[cfg(feature = "X")]` check and a `Game::is_X` check to make some game-specific code both compile and run right.
@@ -41,5 +41,6 @@ You will often have to do *both* a `#[cfg(feature = "X")]` check and a `Game::is
 Each block is sorted alphabetically.
 Multiple items are combined into `{` lists `}` only when they come from the same module, with the exception of `data` modules which are combined to avoid repeating the `#[cfg(feature = ...)]` over and over.
 
+## Clippy
 
-
+While "cargo clippy" is used as a guide, it is not necessary to keep the clippy warnings at zero. Occasionally going through and fixing the most easily fixed clippy warnings is enough. There are also cases where clippy gives bad advice; feel free to ignore those.
