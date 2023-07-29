@@ -22,15 +22,24 @@ Lookup functions take an `Item` and then a `&str` or `Token`. Validator function
 
 ## Features
 
-The validator defines a *feature* for each game it supports (`ck3` and `vic3`).
+The validator defines a *feature* for each game it supports (`ck3`, `vic3` and `imperator`).
 Normal `cargo` rules are that features must be additive, not conflicting, but we're breaking that rule.
-You can turn on either `ck3` or `vic3` but not both.
-This is done by deciding whether to build the `ck3-tiger` or the `vic3-tiger` crate. Each contains a binary and depends on the feature it needs.
+You can turn on either `ck3` or `vic3` or `imperator` but not more than one.
+This is done by deciding whether to build the `ck3-tiger` or the `vic3-tiger` or the `imperator-tiger` crate.
+Each contains a binary and depends on the feature it needs.
 
-The code should be buildable with either feature without emitting warnings. This can sometimes involve silencing warnings with `#[allow(...)]` attributes in the code.
+The code should be buildable with each feature without emitting warnings. This can sometimes involve silencing warnings with `#[allow(...)]` attributes in the code.
+
+There is ongoing work to make the features additive after all, in order to make `cargo doc` work right.
+It means you can no longer rely on the features to decide which game's logic to apply.
+To support correct operation when there is more than one feature defined, there is the `Game` type, with some functions to query which game is being validated.
+You will often have to do *both* a `#[cfg(feature = "X")]` check and a `Game::is_X` check to make some game-specific code both compile and run right.
 
 ## Imports
 
 `use` statements go at the top of the file, with imports from `std` in a separate block at the top, then imports from other crates, then `crate::` imports from the validator itself.
 Each block is sorted alphabetically.
 Multiple items are combined into `{` lists `}` only when they come from the same module, with the exception of `data` modules which are combined to avoid repeating the `#[cfg(feature = ...)]` over and over.
+
+
+
