@@ -6,6 +6,7 @@
 * [[JSON output format]]
 * [[Overview for coders]]
 * [[Coding style]]
+* [Annotated source code](https://amtep.github.io/ck3-tiger/tiger_lib/)
 
 ## Notes about future development
 Many of the Todo and Ideas items would be good starting points for new contributors.
