@@ -29,6 +29,7 @@ Ideas for potential checks
 ## Tooltips
 * `create_character` is not executed during tooltip generation, so the scope it creates won't exist yet. Suggest `hidden_effect_new_object`.
 * iterators should have a `custom =` to summarize the iterator. ("All infidel counties:" for example)
+* Check for duplicate traits in stress_impact. They cause duplicate tooltips and probably indicate a logic error as well
 
 ## Performance
 * Doing `if = { limit = {` in an iterator is often redundant, you can do `limit = {` directly in the iterator instead.
