@@ -2,6 +2,9 @@
 
 ## False positives
 
+* Change how game concepts are handled in Ck3. Instead of starting with the |E and expecting a game concept, start with the game concept and complain if there's no |E.
+* Currently all localizations are validated without scope information, even if they are also validated with scope information. Change this around so that they are only validated without if there was no validation with. This will cut down on false positive "unknown datafunction" errors from scope names that start with uppercase.
+
 ## Features
 
 * Make load_mod config option work with Vic3
