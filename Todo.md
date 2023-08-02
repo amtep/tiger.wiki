@@ -7,7 +7,7 @@
 
 ## Features
 
-* If localization has a scope of the same name as a game concept, which one wins? Check this in-game and warn if it happens.
+* When a datatype expression ends with `)]` and there are too many `)`, say so instead of "unexpected character". Also warn at only untidy level if the extra parens are at the end.
 * Make load_mod config option work with Vic3
 * The `validation` errorkey is overused, and more specific errorkeys should be broken off from it. One candidate is "structure" for when a value is encountered instead of a block or vice versa.
 * Check that relation flags actually belong to the relation they are used with
