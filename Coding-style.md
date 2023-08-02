@@ -9,7 +9,8 @@ Some of the huge tables could probably benefit from an exception to this formatt
 
 ### Line length
 
-The code is intended to be viewed with a 130 character wide terminal, and it's okay to use that full width. Multiline comments should generally be less wide, though, simply for readability.
+The code is intended to be viewed with a 130 character wide terminal, and it's okay to use that full width (within the limitations of `cargo fmt`).
+Multiline comments should generally be less wide, though, simply for readability.
 
 ## Variable names
 
