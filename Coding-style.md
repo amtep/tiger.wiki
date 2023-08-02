@@ -63,6 +63,8 @@ Each block is sorted alphabetically.
 
 Multiple items are combined into `{` lists `}` only when they come from the same module, with the exception of `data` modules imported into the `everything` module. They are combined to avoid repeating the `#[cfg(feature = ...)]` over and over.
 
+Importing enum variants in bulk should be rare; it's generally done to make large table declarations smaller, with those tables being in modules just for the tables.
+
 ## Clippy
 
 While "cargo clippy" is used as a guide, it is not necessary to fix everything it warns about.
