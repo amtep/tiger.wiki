@@ -16,6 +16,14 @@ Unfortunately I haven't found a way to make this work with the type system. I tr
 
 Before this can be merged, I need a solution to the types problem.
 
+## cached-parse
+
+This branch is a work in progress for caching the output of the pdx parser and serializing/deserializing it instead of parsing the same files again.
+
+One thing making it tricky is the way `Token` and `Loc` contain `&'static` references to global tables.
+
+Before this can be merged, it needs to be completed.
+
 ## `test-windows`
 
 This branch is not meant for merging. It is used by `.github/workflows/test-windows.yml` to make builds for Windows, so that they can be tested by contributors before a release is made.
