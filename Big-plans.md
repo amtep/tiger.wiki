@@ -77,4 +77,8 @@ Work on this has started. Not all localizations have gotten this treatment thoug
 
 ## Automated tests
 
-There aren't any working tests right now. I just test stuff on the base game's files. Now that the error reporting module collects its reports before printing, it would be nice to write tests that can look at those reports. The old ones relied on parsing the output, which was very fragile.
+The automated tests are really minimal, with a few tests for events and decisions.
+
+Mostly I just test stuff on the base game's files, and see if the output changes in expected ways.
+
+It would be nice to have broad coverage of the checks made by the validator. A good first step would be to verify that every item type is validated at all.
