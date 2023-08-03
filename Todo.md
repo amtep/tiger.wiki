@@ -1,7 +1,5 @@
 ## Bugs
 
-* mtth only allows one add and one factor; should be multiple
-
 ## False positives
 
 ## Features
