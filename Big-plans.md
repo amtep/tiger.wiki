@@ -24,17 +24,7 @@ An alternative would be to skip the parsing step and cache a serialization of th
 
 ## Allowing ck3 and vic3 features to be turned on at the same time
 
-This is needed to get `cargo doc` to work in a useful way. Otherwise you get two sets of docs, with subtle variations depending on the feature.
-
-Technically it's only necessary that the lib compiles with both features on, not that it works right. It would be nice if it also works right, though.
-
-Implementation will probably be that `Everything::new` gets a `Game` parameter, supplied by the executables, and `Game` is constructed in such a way that it can be optimized away completely if only one feature is enabled. This way the code that needs to know which game it is can do `data.is_ck3()` or `data.is_vic3()`. It may mean passing `data` to some places where it isn't passed yet.
-
-The types `Scopes` and `Item` will also need to be combined. Both of them can have a "generic" section and then a section per game. `Scopes` should probably get overlapping bitfields in order to avoid growing to u128. The variants should all be marked with `cfg` so that building with only one feature enabled serves as a check that none of the variants for one game have leaked into the other game.
-
-The table lookups will need to have the lookup code separated from the actual tables, so that the lookup code can determine which game it is before selecting which table to look in.
-
-The hardest part, though, will be the `Datatype` enum. It has hundreds of variants, and is automatically generated for each game. Combining that into one big list will be challenging, especially considering the amount of overlap in names. One option is to have a top-level `Datatype` enum with `Ck3` and `Vic3` variants, where each variant takes an enum specialized for each game. It will be verbose. But the main drawback will be that there's no easy way to refer to generic types such as CString or int32. It may be necessary to change the automatic generation so that it is aware of these generic types and leaves them out of the game-specific variants.
+Currently the lib compiles with both features on, but it doesn't always work right. Some tables will contain entries they shouldn't, for example the language table will have all the languages from vic3 even when validating ck3.
 
 ## Passing scopes from events and on_actions through to the events and on_actions they trigger
 
