@@ -2,6 +2,8 @@
 
 ## False positives
 
+* This is valid: `#TOOLTIP:GAME_TRAIT,lifestyle_physician,[GetNullCharacter] #L Physician#!#!` but tiger complaing about the `[GetNullCharacter]` there.
+
 ## Features
 
 * Make load_mod config option work with Vic3
