@@ -2,7 +2,7 @@
 
 ## False positives
 
-* This is valid: `#TOOLTIP:GAME_TRAIT,lifestyle_physician,[GetNullCharacter] #L Physician#!#!` but tiger complaing about the `[GetNullCharacter]` there.
+* This is valid: `#TOOLTIP:GAME_TRAIT,lifestyle_physician,[GetNullCharacter] #L Physician#!#!` but tiger complains about the `[GetNullCharacter]` there.
 
 ## Features
 
