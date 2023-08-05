@@ -14,6 +14,7 @@ Ideas for potential checks
 * Mark province ids that are not represented on provinces.png, and warn if their prov ids are used
 * Warn about if/else_if sequences where the limit blocks are identical, or where the effects are identical
 * Warn about duplicate events in on_actions
+* Warn if trying to use a vassal effect on what may be an independent ruler, such as when doing has_vassal_stance inside any_ruler. This is a tricky one.
 
 ## Advice
 * `50 = 0` in random_list is invalid, suggest `50 = {}` instead
