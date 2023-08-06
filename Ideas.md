@@ -27,6 +27,7 @@ Ideas for potential checks
 
 ## GUI
 * ck3 crashes if you have multiple objects with `resizeparent` in one parent
+* also crashes if both parent and child container have `resizeparent`
 * Can't do `datacontext = [Character.GetLiege]` if your datacontext is already `Character` (and more generally, writing the datacontext you're already in)
 * Warn if trying to use a saved scope inside a branch of Select_CString or Select_Localization
 
