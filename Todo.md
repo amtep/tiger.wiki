@@ -4,6 +4,8 @@
 
 ## False positives
 
+* loca markup can include periods in `#tooltip` sections
+
 ## Features
 
 * Make load_mod config option work with Vic3
