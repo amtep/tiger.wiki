@@ -53,6 +53,9 @@ Ideas for potential checks
 ## Gfx
 * CK3 needs all of its bones to be oriented y+ in rest position
 
+## Features
+* The games have their version in field `rawVersion` of `launcher/launcher-settings.json` in their steamapp dir. We can use that to check if the version matches with what tiger expects.
+
 ## Crashes
 * If you try to use scripted triggers in music files it will crash on startup
 * scripted_triggers in the dynasty legacy tracks too, though individual perks are fine
