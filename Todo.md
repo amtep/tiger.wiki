@@ -1,7 +1,5 @@
 ## Bugs
 
-* relative paths in .mod files don't work, because tiger ends up doing mod/mod/
-
 ## False positives
 
 * loca markup can include periods in `#tooltip` sections
