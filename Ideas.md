@@ -55,6 +55,7 @@ Ideas for potential checks
 
 ## Features
 * The games have their version in field `rawVersion` of `launcher/launcher-settings.json` in their steamapp dir. We can use that to check if the version matches with what tiger expects.
+* Some kind of "#tiger: ignore(...)" syntax in the script to turn off specific warnings for the next blockitem.
 
 ## Crashes
 * If you try to use scripted triggers in music files it will crash on startup
