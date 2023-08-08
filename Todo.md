@@ -2,6 +2,8 @@
 
 ## False positives
 
+* Don't warn about "this if does not affect the script value" if the if's limit saves temporary scope values
+
 ## Features
 
 * "recursive property must be yes"
