@@ -3,6 +3,7 @@
 ## False positives
 
 * Don't warn about "this if does not affect the script value" if the if's limit saves temporary scope values
+* Don't do strict scope checking of scripted list definitions. Instead, do the script scope checking at every use.
 
 ## Features
 
