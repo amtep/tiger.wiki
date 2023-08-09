@@ -24,14 +24,6 @@ One thing making it tricky is the way `Token` and `Loc` contain `&'static` refer
 
 Before this can be merged, it needs to be completed.
 
-## gui2
-
-This branch is a work in progress for full gui validation. It is the second attempt; the first attempt was fatally flawed because it didn't handle block overrides.
-
-It still has a logic error in the block overrides that needs to be tracked down.
-
-Before this can be merged, it needs to be completed.
-
 ## `test-windows`
 
 This branch is not meant for merging. It is used by `.github/workflows/test-windows.yml` to make builds for Windows, so that they can be tested by contributors before a release is made.
