@@ -8,6 +8,7 @@
 ### Programming documentation
 * [[Overview for coders]]
 * [[Coding style]]
+* [[Updating to new game versions]]
 * [Documented source code](https://amtep.github.io/ck3-tiger/tiger_lib/)
 
 ## Notes about future development
