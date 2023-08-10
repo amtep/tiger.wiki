@@ -16,7 +16,7 @@ If there are new `Scopes` types, they need to be updated in several places: the 
 
 ## `data_types` logs
 
-There is a tool `munch-data-types` (under the `utils` crate) that can read the data_types logs and update the files under `tables::include` for the given game type. After running it you can check its changes and then check those in to git.
+There is a tool `munch-data-types` (under the `utils` crate) that can read the data_types logs and update the files under `tables::include` for the given game type. After running it you can check its changes and then check those in to git. Especially check that the tool didn't un-do improvements to the table, such as more specific argument types.
 
 It doesn't work for Imperator because its format is different, but Imperator is not expected to get game updates.
 
