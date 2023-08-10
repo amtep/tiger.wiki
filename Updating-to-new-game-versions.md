@@ -20,7 +20,7 @@ There is a tool `munch-data-types` (under the `utils` crate) that can read the d
 
 For ck3 you'll have to provide it a list of game concepts (including aliases). I just use some regexps to extract those from common/game_concepts.
 
-It doesn't work for Imperator because its format is different, but Imperator is not expected to get game updates.
+`munch-data-types` doesn't work for Imperator because its format is different, but Imperator is not expected to get game updates.
 
 ## script diffs
 
