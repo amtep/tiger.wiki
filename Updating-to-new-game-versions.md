@@ -20,10 +20,6 @@ There is a tool `munch-data-types` (under the `utils` crate) that can read the d
 
 It doesn't work for Imperator because its format is different, but Imperator is not expected to get game updates.
 
-It's also possible that I broke the tool for Ck3 and Vic3, I'll have to check.
-
-You'll have to re-do two bugfixes: `IntToFixedPoint` returns a `CFixedPoint`, not a `float`, and `IntToUnsigned` returns a `uint32`, not a `float`. (I guess it makes sense to code these bugfixes into the tool).
-
 ## script diffs
 
 I have the entire ck3, vic3, and imperator script files checked into git locally, so I can diff between the old and new versions. (I use `.gitignore` to avoid storing the huge graphical files).
