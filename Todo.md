@@ -4,7 +4,6 @@
 
 ## Features
 
-* Straighten out the mix of / and \ in pathnames printed on windows
 * "Duplicate children with the same name override previous widgets."
 * "Animation has more than one property specified in the animation block which is not allowed"
 * Make load_mod config option work with Vic3
