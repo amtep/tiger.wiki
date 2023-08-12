@@ -4,6 +4,7 @@
 
 ## Features
 
+* `good = yes` is only for genetic traits
 * "Duplicate children with the same name override previous widgets."
 * "Animation has more than one property specified in the animation block which is not allowed"
 * The `validation` errorkey is overused, and more specific errorkeys should be broken off from it.
