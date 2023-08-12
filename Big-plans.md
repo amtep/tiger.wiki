@@ -19,10 +19,10 @@ This would require:
 * A way for the `Everything` type to load only a mod, not vanilla.
 * Skip validation, just load (this is easy)
 * Exporting of the `Item` type and its iterator and to-string methods
-* Exporting of the iter_itype method
-* Make sure iter_itype works on all item types, even the special-cased ones
+* Export an `item_keys` method
+* Make sure it works on all item types, even the special-cased ones
+* Make sure it works on flag-type items
 * But don't return the ones from the builtin tables as "defined" in every mod
-* Give an interface for reading flag-type items as well
 * Exporting of Token and Loc
 * Make sure loading multiple `Everything` instances in sequence works.
 
