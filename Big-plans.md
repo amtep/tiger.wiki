@@ -10,22 +10,6 @@ It would be nice if tiger could integrate with an IDE to provide its error messa
 
 * And of course support for the language server protocol.
 
-## Mod analyzer
-
-There's some demand for a tool that can load a mod's files and return all the items that were defined in them, in order to analyze mod lists for conflicts.
-
-This would require:
-
-* A way for the `Everything` type to load only a mod, not vanilla.
-* Skip validation, just load (this is easy)
-* Exporting of the `Item` type and its iterator and to-string methods
-* Export an `item_keys` method
-* Make sure it works on all item types, even the special-cased ones
-* Make sure it works on flag-type items
-* But don't return the ones from the builtin tables as "defined" in every mod
-* Exporting of Token and Loc
-* Make sure loading multiple `Everything` instances in sequence works.
-
 ## New parsers
 
 The pdxfile parser is currently the slowest part of the code, followed by the localization parser. It probably spends most of its time skipping spaces. Rewriting it for speed could be helpful. Some ideas:
