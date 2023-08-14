@@ -22,9 +22,11 @@ A complete rewrite could be done with something like `nom` but I don't know if i
 
 An alternative would be to skip the parsing step and cache a serialization of the results, and deserialize that if the file hasn't changed. Deserializing is probably faster than parsing.
 
-## Allowing ck3 and vic3 features to be turned on at the same time
+## Allowing all features to be turned on at the same time
 
-Currently the lib compiles with both features on, but it doesn't always work right. Some tables will contain entries they shouldn't, for example the language table will have all the languages from vic3 even when validating ck3.
+Currently the lib can compile with both `ck3` and `vic3` features on, but it doesn't always work right. Some tables will contain entries they shouldn't, for example the language table will have all the languages from vic3 even when validating ck3.
+
+It doesn't yet compile if `imperator` is also on.
 
 ## Passing scopes from events and on_actions through to the events and on_actions they trigger
 
