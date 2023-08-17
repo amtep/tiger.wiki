@@ -15,6 +15,7 @@ Ideas for potential checks
 * Warn about if/else_if sequences where the limit blocks are identical, or where the effects are identical
 * Warn about duplicate events in on_actions
 * Warn if trying to use a vassal effect on what may be an independent ruler, such as when doing has_vassal_stance inside any_ruler. This is a tricky one.
+* Warn about duplicate triggers in a list of triggers
 
 ## Advice
 * `50 = 0` in random_list is invalid, suggest `50 = {}` instead
