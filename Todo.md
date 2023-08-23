@@ -8,6 +8,7 @@
 
 ## Features
 
+* command-line flag to specify location of conf file
 * Give loca macros a "from here" link just like script macros
 * Straighten out checking of args in datatypes when the type is unknown
 * `good = yes` is only for genetic traits
