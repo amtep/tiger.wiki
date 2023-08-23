@@ -6,6 +6,9 @@
 
 ## Features
 
+* Allow multiple `alias` fields in game concepts
+* Give loca macros a "from here" link just like script macros
+* Straighten out checking of args in datatypes when the type is unknown
 * `good = yes` is only for genetic traits
 * "Duplicate children with the same name override previous widgets."
 * In gui, `fontsize_min` should be greater than 0 and less than 12
