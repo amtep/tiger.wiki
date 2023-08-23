@@ -6,7 +6,6 @@
 
 ## Features
 
-* `sounds/GUIDs.txt` is no longer useful. Use a list extracted from CK3, like with the other games.
 * Validate the cultural tradition categories
 * `good = yes` is only for genetic traits
 * "Duplicate children with the same name override previous widgets."
