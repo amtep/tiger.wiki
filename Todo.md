@@ -3,10 +3,11 @@
 ## False positives
 
 * `GetScriptValueBreakdown` is a new macro in `data_binding` with CK3 1.10, but it's also a defined promote and function for `TopScope`. Need to verify which one wins in-game, and whether it depends on the number of arguments, and fix tiger to behave the same way.
+* Allow multiple `alias` fields in game concepts
+* Allow "icon" in artifact slots
 
 ## Features
 
-* Allow multiple `alias` fields in game concepts
 * Give loca macros a "from here" link just like script macros
 * Straighten out checking of args in datatypes when the type is unknown
 * `good = yes` is only for genetic traits
