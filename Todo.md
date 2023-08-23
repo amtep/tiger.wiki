@@ -6,7 +6,6 @@
 
 ## Features
 
-* Validate the cultural tradition categories
 * `good = yes` is only for genetic traits
 * "Duplicate children with the same name override previous widgets."
 * In gui, `fontsize_min` should be greater than 0 and less than 12
