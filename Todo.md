@@ -3,7 +3,6 @@
 ## False positives
 
 * `GetScriptValueBreakdown` is a new macro in `data_binding` with CK3 1.10, but it's also a defined promote and function for `TopScope`. Need to verify which one wins in-game, and whether it depends on the number of arguments, and fix tiger to behave the same way.
-* Allow "icon" in artifact slots
 
 ## Features
 
