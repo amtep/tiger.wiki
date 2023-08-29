@@ -7,7 +7,6 @@
 ## Features
 
 * command-line flag to specify location of conf file
-* Give loca macros a "from here" link just like script macros
 * `good = yes` is only for genetic traits
 * "Duplicate children with the same name override previous widgets."
 * In gui, `fontsize_min` should be greater than 0 and less than 12
