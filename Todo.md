@@ -6,6 +6,7 @@
 
 ## Features
 
+* conf setting for --unused
 * command-line flag to specify location of conf file
 * `good = yes` is only for genetic traits
 * "Duplicate children with the same name override previous widgets."
