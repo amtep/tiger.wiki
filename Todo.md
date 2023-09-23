@@ -1,5 +1,7 @@
 ## Bugs
 
+
+
 ## False positives
 
 * `GetScriptValueBreakdown` is a new macro in `data_binding` with CK3 1.10, but it's also a defined promote and function for `TopScope`. Need to verify which one wins in-game, and whether it depends on the number of arguments, and fix tiger to behave the same way.
@@ -7,6 +9,7 @@
 
 ## Features
 
+* Do some checks on variable names: don't allow `.` or `:`
 * it seems `after` doesn't get executed if there's no `option` (common in hidden events)
 * conf setting for --unused
 * command-line flag to specify location of conf file
