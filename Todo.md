@@ -9,12 +9,15 @@
 
 ## Features
 
+* vic3: `state_building_$BUILDING$_max_level_add` modifiers should be dynamic based on which builds have has_max_level
+* vic3: laws can have any modifiers, even nonexistent ones, as long as they have a modifier definition. It's assumed that the mod implements them by checking for the law.
+* vic3: special warning for `building_input_$GOODS$_mult`, which doesn't exist (while `_add` does exist, and `state_building_input_mult` also exists)
 * Do some checks on variable names: don't allow `.` or `:`
 * it seems `after` doesn't get executed if there's no `option` (common in hidden events)
 * conf setting for --unused
 * command-line flag to specify location of conf file
 * `good = yes` is only for genetic traits
-* "Duplicate children with the same name override previous widgets."
+* gui: "Duplicate children with the same name override previous widgets."
 * In gui, `fontsize_min` should be greater than 0 and less than 12
 * "Animation has more than one property specified in the animation block which is not allowed"
 * The `validation` errorkey is overused, and more specific errorkeys should be broken off from it.
