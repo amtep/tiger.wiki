@@ -9,6 +9,8 @@
 
 ## Features
 
+* ck3: Warn about characters who die before they're born
+* Warn about folders that should be under common/ but aren't 
 * vic3: `state_building_$BUILDING$_max_level_add` modifiers should be dynamic based on which builds have has_max_level
 * vic3: laws can have any modifiers, even nonexistent ones, as long as they have a modifier definition. It's assumed that the mod implements them by checking for the law.
 * vic3: special warning for `building_input_$GOODS$_mult`, which doesn't exist (while `_add` does exist, and `state_building_input_mult` also exists)
