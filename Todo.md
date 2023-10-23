@@ -9,6 +9,7 @@
 
 ## Features
 
+* ck3: cultural parameters are localized with `cultural_parameter_{key}` but the key is lowercased
 * ck3: Warn about characters who die before they're born
 * Warn about folders that should be under common/ but aren't 
 * vic3: `state_building_$BUILDING$_max_level_add` modifiers should be dynamic based on which builds have has_max_level
