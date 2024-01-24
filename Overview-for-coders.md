@@ -12,8 +12,7 @@ A `Loc` specifies the pathname to the file in which a `Token` appears (starting 
 well as the line number and column number within that file. It is mostly used for error reporting, both in the reports themselves 
 and to control what gets reported.
 
-Most tokens are directly from the script files, but there are also synthetic tokens that represent the logical value, not the lite
-ral value, of a piece of script. This occurs mostly in macro processing.
+Most tokens are directly from the script files, but there are also synthetic tokens that represent the logical value, not the literal value, of a piece of script. This occurs mostly in macro processing.
 
 Two tokens compare equal if their strings are equal, regardless of their locs.
 
