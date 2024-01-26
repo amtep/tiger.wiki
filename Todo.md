@@ -6,6 +6,7 @@
 
 * `GetScriptValueBreakdown` is a new macro in `data_binding` with CK3 1.10, but it's also a defined promote and function for `TopScope`. Need to verify which one wins in-game, and whether it depends on the number of arguments, and fix tiger to behave the same way.
 * Character names are rarely localized even though they should be. Suppress the warning for languages that use latin alphabets, or maybe make it "untidy" level. Exception: still warn if the name contains `_` characters.
+* CK3 as of 1.11 has a macro call with `OPERATOR = >=` and the parser doesn't like it
 
 ## Features
 
