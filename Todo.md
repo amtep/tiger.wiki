@@ -1,6 +1,6 @@
 ## Bugs
 
-
+* In vic3, there are `validate_modifs` calls that accept any modif type. Unfortunately the `validate_modifs` internals try to narrow it down to one type. This is not the desired behavior here.
 
 ## False positives
 
