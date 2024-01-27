@@ -1,7 +1,5 @@
 ## Bugs
 
-* In vic3, there are `validate_modifs` calls that accept any modif type. Unfortunately the `validate_modifs` internals try to narrow it down to one type. This is not the desired behavior here.
-
 ## False positives
 
 * `GetScriptValueBreakdown` is a new macro in `data_binding` with CK3 1.10, but it's also a defined promote and function for `TopScope`. Need to verify which one wins in-game, and whether it depends on the number of arguments, and fix tiger to behave the same way.
