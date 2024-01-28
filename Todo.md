@@ -8,7 +8,6 @@
 
 ## Features
 
-* gui: allow `mirror = horizontal|vertical`
 * ck3: support for the named house unity stages
 * ck3: cultural parameters are localized with `cultural_parameter_{key}` but the key is lowercased
 * ck3: Warn about characters who die before they're born
