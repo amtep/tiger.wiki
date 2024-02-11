@@ -28,6 +28,8 @@ Note that `ck3-tiger`, `vic3-tiger`, `imperator-tiger` have the version number t
 
 ## Tag the new commit with `v` followed by the version number
 
+`git tag v0.x.y`
+
 ## Push the new commit to main and then push the tag
 
 This will automatically start a github action that builds and publishes a new release.
