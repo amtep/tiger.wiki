@@ -1,3 +1,7 @@
+## Permissions
+
+It's possible that some of these steps can only be done by the main author, but at least they're now documented.
+
 ## Choose a new version number
 
 Look at the current latest release and either increase the third number, or increase the second number and set the third number to zero. Which one you do depends on how large the changes are.
