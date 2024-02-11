@@ -40,7 +40,7 @@ The new release will have your latest commit message (the one you made above) as
 
 This takes about 5 minutes.
 
-## Publish the new versions to `crate.io`
+## Publish the new versions to `crates.io`
 
 * `cargo publish`
 * `cargo publish -p ck3-tiger`
