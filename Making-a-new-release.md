@@ -25,6 +25,7 @@ Note that `ck3-tiger`, `vic3-tiger`, `imperator-tiger` have the version number t
 * Start the commit message with `Version ` followed by the new version
 * Blank line, then the patchlevels of CK3 and Vic3 this version supports (imperator will come later)
 * Then go through the git log back to the previous patch and list every change that users will want to know about. Feel free to brag a bit. Start each entry with `* ` and separate the entries into sections like "Fix false positives", "Bugfixes", "Features", "Performance", "Other", and whatever else seems appropriate. Don't worry too much about what goes where; in particular, bugfixes can be hard to tell apart from false positive fixes.
+* Try to add `ck3:` or `vic3:` before each entry where relevant, so that users who only care about one of the games can pick those out.
 
 ## Tag the new commit with `v` followed by the version number
 
