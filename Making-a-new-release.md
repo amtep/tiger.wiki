@@ -38,6 +38,8 @@ The new release will have your latest commit message (the one you made above) as
 
 ## Wait for the release publication on github to succeed
 
+This takes about 5 minutes.
+
 ## Publish the new versions to `crate.io`
 
 * `cargo publish`
