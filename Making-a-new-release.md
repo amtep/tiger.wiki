@@ -1,5 +1,3 @@
-## Permissions
-
 It's possible that some of these steps can only be done by the main author, but at least they're now documented.
 
 ## Choose a new version number
