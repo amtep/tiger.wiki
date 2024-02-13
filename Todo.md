@@ -1,5 +1,7 @@
 ## Bugs
 
+* tiger currently assumes that @ values handling is re-parsed when macros are re-parsed, but some testing shows that all @ values are substituted before macro processing begins. This could be used to simplify the storage of macros because there's no need to preserve `LocalMacros` if the substitution can be done at parse time.
+
 ## False positives
 
 * `GetScriptValueBreakdown` is a new macro in `data_binding` with CK3 1.10, but it's also a defined promote and function for `TopScope`. Need to verify which one wins in-game, and whether it depends on the number of arguments, and fix tiger to behave the same way.
