@@ -9,11 +9,10 @@
 
 ## Features
 
+* ck3: check religions against multiple doctrines from the same doctrines block (respecting the `number_of_picks` field of course)
 * ck3: cultural parameters are localized with `cultural_parameter_{key}` but the key is lowercased
-* ck3: Warn about characters who die before they're born
 * Warn about folders that should be under common/ but aren't 
 * vic3: `state_building_$BUILDING$_max_level_add` modifiers should be dynamic based on which buildings have `has_max_level`
-* vic3: laws can have any modifiers, even nonexistent ones, as long as they have a modifier definition. It's assumed that the mod implements them by checking for the law.
 * vic3: special warning for `building_input_$GOODS$_mult`, which doesn't exist (while `_add` does exist, and `state_building_input_mult` also exists)
 * Do some checks on variable names: don't allow `.` or `:`
 * it seems `after` doesn't get executed if there's no `option` (common in hidden events)
