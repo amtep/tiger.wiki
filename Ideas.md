@@ -46,7 +46,6 @@ Ideas for potential checks
 
 ## History
 * title history: Warn if one character gets multiple different lieges on the same day
-* warn if a character is born twice or dies twice
 
 ## Gfx
 * CK3 needs all of its bones to be oriented y+ in rest position
