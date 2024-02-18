@@ -179,7 +179,6 @@
 * `common/achievements/fp2_achievements.txt`
 * `common/achievements/fp3_achievements.txt`
 * `common/achievements/standard_achievements.txt`
-* `common/activities/00_activity_feast.txt`
 * `common/ai_goaltypes/00_testgoals.txt`
 * `common/ai_war_stances/00_ai_war_stances.txt`
 * `common/artifacts/blueprints/00_reforge.txt`
