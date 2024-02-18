@@ -172,7 +172,6 @@
 
 ## An edited version of the list above, with unneeded files removed
 
-* `checksum_manifest.txt`
 * `common/achievement_groups.txt`
 * `common/achievements/ep1_achievements.txt`
 * `common/achievements/ep2_achievements.txt`
