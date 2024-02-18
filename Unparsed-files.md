@@ -213,7 +213,6 @@
 * `content_source/map_objects/generators/tree_pine_01_a_generators.txt`
 * `content_source/map_objects/generators/tree_pine_01_b_generators.txt`
 * `content_source/map_objects/generators/tree_pine_impassable_01_a_generators.txt`
-* `content_source/TODO.txt`
 * `dlc/dlc004_ep1/music/main_themes/roco_music.txt`
 * `dlc_metadata/00_dlc_metadata.txt`
 * `gfx/court_scene/scene_environment/court_scene_environment_indian.txt`
