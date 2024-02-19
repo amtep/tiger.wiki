@@ -15,7 +15,6 @@
 * Do some checks on variable names: don't allow `.` or `:`
 * it seems `after` doesn't get executed if there's no `option` (common in hidden events)
 * conf setting for --unused
-* command-line flag to specify location of conf file
 * `good = yes` is only for genetic traits
 * gui: "Duplicate children with the same name override previous widgets."
 * In gui, `fontsize_min` should be greater than 0 and less than 12
