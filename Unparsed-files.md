@@ -17,8 +17,6 @@
 * `common/coat_of_arms/options/atlases.txt`
 * `common/coat_of_arms/options/readme.txt`
 * `common/console_groups/00_groups.txt`
-* `common/courtier_guest_management/courtier_management.txt`
-* `common/courtier_guest_management/guest_management.txt`
 * `common/culture/name_equivalency/00_names.txt`
 * `common/guest_system/00_guest_system.txt`
 * `common/lease_contracts/00_theocracy_lease.txt`
@@ -185,10 +183,7 @@
 * `common/ai_war_stances/00_ai_war_stances.txt`
 * `common/artifacts/blueprints/00_reforge.txt`
 * `common/coat_of_arms/options/atlases.txt`
-* `common/coat_of_arms/options/readme.txt`
 * `common/console_groups/00_groups.txt`
-* `common/courtier_guest_management/courtier_management.txt`
-* `common/courtier_guest_management/guest_management.txt`
 * `common/culture/name_equivalency/00_names.txt`
 * `common/guest_system/00_guest_system.txt`
 * `common/lease_contracts/00_theocracy_lease.txt`
