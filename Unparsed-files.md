@@ -12,7 +12,6 @@
 * `common/achievements/standard_achievements.txt`
 * `common/activities/00_activity_feast.txt`
 * `common/ai_goaltypes/00_testgoals.txt`
-* `common/artifacts/blueprints/00_reforge.txt`
 * `common/coat_of_arms/options/atlases.txt`
 * `common/coat_of_arms/options/readme.txt`
 * `common/console_groups/00_groups.txt`
@@ -178,7 +177,6 @@
 * `common/achievements/fp3_achievements.txt`
 * `common/achievements/standard_achievements.txt`
 * `common/ai_goaltypes/00_testgoals.txt`
-* `common/artifacts/blueprints/00_reforge.txt`
 * `common/coat_of_arms/options/atlases.txt`
 * `common/console_groups/00_groups.txt`
 * `common/lease_contracts/00_theocracy_lease.txt`
