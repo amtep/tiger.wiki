@@ -15,8 +15,6 @@
 * `common/coat_of_arms/options/atlases.txt`
 * `common/coat_of_arms/options/readme.txt`
 * `common/console_groups/00_groups.txt`
-* `common/guest_system/00_guest_system.txt`
-* `common/lease_contracts/00_theocracy_lease.txt`
 * `common/modifier_icons/00_modifier_icons.txt`
 * `common/province_terrain/00_province_terrain.txt`
 * `common/province_terrain/01_province_properties.txt`
@@ -179,7 +177,6 @@
 * `common/ai_goaltypes/00_testgoals.txt`
 * `common/coat_of_arms/options/atlases.txt`
 * `common/console_groups/00_groups.txt`
-* `common/lease_contracts/00_theocracy_lease.txt`
 * `common/modifier_icons/00_modifier_icons.txt`
 * `common/province_terrain/00_province_terrain.txt`
 * `common/province_terrain/01_province_properties.txt`
