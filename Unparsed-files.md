@@ -306,8 +306,6 @@
 * `common/achievements/cots_achievements.txt`
 * `common/achievements/standard_achievments.txt`
 * `common/achievements/voiceofthepeopleachievements.txt`
-* `common/alert_groups/00_alert_groups.txt`
-* `common/alert_types/00_alert_types.txt`
 * `common/coat_of_arms/options/atlases.txt`
 * `common/coat_of_arms/options/readme.txt`
 * `common/culture_graphics/00_culture_graphics.txt`
@@ -622,8 +620,6 @@
 * `common/achievements/cots_achievements.txt`
 * `common/achievements/standard_achievments.txt`
 * `common/achievements/voiceofthepeopleachievements.txt`
-* `common/alert_groups/00_alert_groups.txt`
-* `common/alert_types/00_alert_types.txt`
 * `common/coat_of_arms/options/atlases.txt`
 * `common/culture_graphics/00_culture_graphics.txt`
 * `common/dynamic_company_names/00_dynamic_company_names.txt`
