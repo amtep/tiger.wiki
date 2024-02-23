@@ -310,12 +310,6 @@
 * `common/alert_types/00_alert_types.txt`
 * `common/coat_of_arms/options/atlases.txt`
 * `common/coat_of_arms/options/readme.txt`
-* `common/commander_orders/00_advance.txt`
-* `common/commander_orders/00_defend.txt`
-* `common/commander_orders/00_patrol_coast.txt`
-* `common/commander_orders/01_convoy_raiding.txt`
-* `common/commander_orders/01_escort_convoys.txt`
-* `common/commander_ranks/00_commander_ranks.txt`
 * `common/company_types/00_companies_africa.txt`
 * `common/company_types/00_companies_americas.txt`
 * `common/company_types/00_companies_asia.txt`
@@ -646,12 +640,6 @@
 * `common/alert_groups/00_alert_groups.txt`
 * `common/alert_types/00_alert_types.txt`
 * `common/coat_of_arms/options/atlases.txt`
-* `common/commander_orders/00_advance.txt`
-* `common/commander_orders/00_defend.txt`
-* `common/commander_orders/00_patrol_coast.txt`
-* `common/commander_orders/01_convoy_raiding.txt`
-* `common/commander_orders/01_escort_convoys.txt`
-* `common/commander_ranks/00_commander_ranks.txt`
 * `common/company_types/00_companies_africa.txt`
 * `common/company_types/00_companies_americas.txt`
 * `common/company_types/00_companies_asia.txt`
