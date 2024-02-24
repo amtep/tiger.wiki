@@ -180,7 +180,6 @@
 * `common/modifier_icons/00_modifier_icons.txt`
 * `common/province_terrain/00_province_terrain.txt`
 * `common/province_terrain/01_province_properties.txt`
-* `common/religion/fervor_modifiers/00_fervor_modifiers.txt`
 * `common/tutorial_lesson_chains/00_tutorial_lesson_chains.txt`
 * `common/tutorial_lessons/00_tutorial_lessons_basics.txt`
 * `common/tutorial_lessons/00_tutorial_lessons_reactive.txt`
