@@ -18,11 +18,9 @@ Before this can be merged, I need a solution to the types problem.
 
 ## cached-parse
 
-This branch is a work in progress for caching the output of the pdx parser and serializing/deserializing it instead of parsing the same files again.
+This branch is a work in progress for caching the output of the pdx parser and serializing/deserializing it instead of parsing the same files again. The idea is to skip both the work of parsing and the I/O of loading the source files. The serialized files are expected to be smaller, so less I/O.
 
-One thing making it tricky is the way `Token` and `Loc` contain `&'static` references to global tables.
-
-Before this can be merged, it needs to be completed.
+Unfortunately, so far it only gives about a 5% speedup, which is not worth introducing the complexity of a cache.
 
 ## `test-windows`
 
