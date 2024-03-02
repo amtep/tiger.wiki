@@ -5,6 +5,7 @@
   "game_custom_data": {
     "replace_paths": [
 ```
+* vic3-tiger-auto has ck3 modfile handling, it needs to be fixed.
 
 ## False positives
 
