@@ -3,7 +3,6 @@
 * Vic3 does seem to have `replace_paths`, it's in the .json file under
 ```
   "game_custom_data": {
-    "multiplayer_synchronized": true,
     "replace_paths": [
 ```
 
