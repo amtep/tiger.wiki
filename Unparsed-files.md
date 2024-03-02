@@ -117,8 +117,6 @@
 * `common/achievements/standard_achievments.txt`
 * `common/achievements/voiceofthepeopleachievements.txt`
 * `common/coat_of_arms/options/atlases.txt`
-* `common/dynamic_company_names/00_dynamic_company_names.txt`
-* `common/legitimacy_levels/00_legitimacy_levels.txt`
 * `common/map_interaction_types/map_interaction_types.txt`
 * `common/military_formation_flags/00_formation_flags.txt`
 * `common/mobilization_option_groups/00_mobilization_option_groups.txt`
