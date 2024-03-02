@@ -117,7 +117,6 @@
 * `common/achievements/standard_achievments.txt`
 * `common/achievements/voiceofthepeopleachievements.txt`
 * `common/coat_of_arms/options/atlases.txt`
-* `common/military_formation_flags/00_formation_flags.txt`
 * `common/mobilization_option_groups/00_mobilization_option_groups.txt`
 * `common/mobilization_options/00_mobilization_option.txt`
 * `common/opinion_modifiers/opinion_modifiers.txt`
