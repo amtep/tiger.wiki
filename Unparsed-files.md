@@ -117,7 +117,6 @@
 * `common/achievements/standard_achievments.txt`
 * `common/achievements/voiceofthepeopleachievements.txt`
 * `common/coat_of_arms/options/atlases.txt`
-* `common/map_interaction_types/map_interaction_types.txt`
 * `common/military_formation_flags/00_formation_flags.txt`
 * `common/mobilization_option_groups/00_mobilization_option_groups.txt`
 * `common/mobilization_options/00_mobilization_option.txt`
@@ -234,7 +233,6 @@
 * `gfx/map/front_entities/front_entities_misc.txt`
 * `gfx/map/front_entities/front_entities_support.txt`
 * `gfx/map/gradient_border_settings/gradient_border_settings.txt`
-* `gfx/map/map_modes/map_modes.txt`
 * `gfx/map/map_object_data/american_unique_buildings.txt`
 * `gfx/map/map_object_data/ap1_unique_buildings.txt`
 * `gfx/map/map_object_data/bp1_unique_buildings.txt`
