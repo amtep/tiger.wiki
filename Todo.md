@@ -1,5 +1,12 @@
 ## Bugs
 
+* Vic3 does seem to have `replace_paths`, it's in the .json file under
+```
+  "game_custom_data": {
+    "multiplayer_synchronized": true,
+    "replace_paths": [
+```
+
 ## False positives
 
 * `GetScriptValueBreakdown` is a new macro in `data_binding` with CK3 1.10, but it's also a defined promote and function for `TopScope`. Need to verify which one wins in-game, and whether it depends on the number of arguments, and fix tiger to behave the same way.
