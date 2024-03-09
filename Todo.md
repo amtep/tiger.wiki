@@ -6,6 +6,7 @@
 
 ## Features
 
+* Fetch the game version number from `launcher/launcher-settings.json` and warn if tiger's version doesn't match. (Don't consider the patchlevel though)
 * ck3: cultural parameters are localized with `cultural_parameter_{key}` but the key is lowercased
 * vic3: `state_building_$BUILDING$_max_level_add` modifiers should be dynamic based on which buildings have `has_max_level`
 * Do some checks on variable names: don't allow `.` or `:`
