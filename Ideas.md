@@ -22,6 +22,7 @@ Ideas for potential checks
 * sometimes you want an `any_` list with empty trigger. User might try `any_... = yes`, but it should be `any_... = {}`
 * If script does `scope:something = { random_mercenary_company ... }` where the iterator is a global iterator, it might be that they mistakenly thought the iterator was for that scope. Advise them that the `scope:something` is redundant.
 * The error.log complains if an interaction category has no common interactions. Make that a static check.
+* When a game update removes a datatype function or promote, give specific advice about it being removed instead of just saying it doesn't exist. Where possible, suggest a new function to use.
 
 ## GUI
 * ck3 crashes if you have multiple objects with `resizeparent` in one parent
