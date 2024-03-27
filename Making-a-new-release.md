@@ -19,6 +19,10 @@ Note that `ck3-tiger`, `vic3-tiger`, `imperator-tiger` have the version number t
 
 `cargo build --release`
 
+## Look at the commit log of all the commits since the previous version
+
+`git log vX.Y.Z..main` (with X.Y.Z being the previous version) will show exactly the commits that went in.
+
 ## Make a commit for the new version
 
 * Include all the `Cargo.toml` and `Cargo.lock` changes
