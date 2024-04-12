@@ -13,7 +13,7 @@ One day we will increase the first number from 0 to 1, but today is not that day
 There's the `Cargo.toml` file in the main directory, and there's one in each of the `ck3-tiger`, `vic3-tiger`, `imperator-tiger`, `tiger-bin-shared`, and `utils` subdirectories.
 We keep all of the version numbers in sync, even if the specific subpackage didn't change.
 
-Note that `ck3-tiger`, `vic3-tiger`, `imperator-tiger` have the version number twice in their `Cargo.toml`, once as the package version and once as the version of `tiger-lib` (the main package) to import. Update both numbers.
+Note that `ck3-tiger`, `vic3-tiger`, `imperator-tiger`, `tiger-bin-shared` have the version number twice in their `Cargo.toml`, once as the package version and once as the version of `tiger-lib` (the main package) to import. Update both numbers.
 
 ## Build tiger once to update the version numbers in `Cargo.lock`
 
