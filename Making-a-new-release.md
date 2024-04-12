@@ -47,6 +47,7 @@ This takes about 5 minutes.
 ## Publish the new versions to `crates.io`
 
 * `cargo publish`
+* `cargo publish -p tiger-bin-shared`
 * `cargo publish -p ck3-tiger`
 * `cargo publish -p vic3-tiger`
 * `cargo publish -p imperator-tiger`
