@@ -24,9 +24,7 @@ An alternative would be to skip the parsing step and cache a serialization of th
 
 ## Allowing all features to be turned on at the same time
 
-Currently the lib can compile with both `ck3` and `vic3` features on, but it doesn't always work right. Some tables will contain entries they shouldn't, for example the language table will have all the languages from vic3 even when validating ck3.
-
-It doesn't yet compile if `imperator` is also on.
+Currently the lib can compile with all of `ck3`, `vic3`, and `imperator` features on, but it doesn't always work right. Some tables will contain entries they shouldn't, for example the language table will have all the languages from vic3 even when validating ck3.
 
 ## Passing scopes from events and on_actions through to the events and on_actions they trigger
 
@@ -43,6 +41,10 @@ While it would mean some mistaken reports, it would be nice to check that a vari
 It may have to be done by subjecting variables to a deduction system similar to `ScopeContext`, and then maybe rerunning the whole validator several times until the deductions stabilize.
 
 There would definitely have to be an override option in the config if this is done. Maybe even some heuristics, for example that a variable named "target" can be multiple types.
+
+## Awareness of scopes gated by `limit` blocks
+
+Sometimes a scripted effect will use `exists` to determine what scope type an input is, and handle different scope types in different branches. It would help if tiger became aware of this script logic, and treated the input value as that scope type only for the clauses guarded by the `exists` limit.
 
 ## Standardizing `ScopeContext` creation
 
