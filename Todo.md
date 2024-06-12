@@ -6,6 +6,7 @@
 
 ## Features
 
+* In create_character, verify that faith, culture and gender are set in some way. (Could be in the template, or via a randomization key)
 * In actions, check for duplicate events in the event tables
 * When running vic3-tiger, and the mod dir is not found, and current directory is a mod, suggest `vic3-tiger .`
 * In add_track_xp, check that the trait actually has a track, and that the "track" field is there if it has multiple tracks
