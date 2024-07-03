@@ -4,8 +4,6 @@ It's possible that some of these steps can only be done by the main author, but 
 
 Look at the current latest release and either increase the third number, or increase the second number and set the third number to zero. Which one you do depends on how large the changes are.
 
-One day we will increase the first number from 0 to 1, but today is not that day.
-
 ## Update your local repo to latest main
 
 ## Edit the new version number into the `Cargo.toml` files
