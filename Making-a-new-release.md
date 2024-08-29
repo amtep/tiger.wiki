@@ -2,7 +2,7 @@ It's possible that some of these steps can only be done by the main author, but 
 
 ## Choose a new version number
 
-Look at the current latest release and either increase the third number, or increase the second number and set the third number to zero. Which one you do depends on how large the changes are.
+Look at the current latest release and either increase the third number, or increase the second number and set the third number to zero. Which one you do depends on how large the changes are. New features generally mean the second number has to go up.
 
 ## Update your local repo to latest main
 
@@ -31,7 +31,7 @@ Note that `ck3-tiger`, `vic3-tiger`, `imperator-tiger`, `tiger-bin-shared` have 
 
 ## Tag the new commit with `v` followed by the version number
 
-`git tag v0.x.y`
+`git tag vX.Y.Z`
 
 ## Push the new commit to main and then push the tag
 
