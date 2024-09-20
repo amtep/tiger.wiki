@@ -120,7 +120,6 @@
 * `common/mobilization_option_groups/00_mobilization_option_groups.txt`
 * `common/mobilization_options/00_mobilization_option.txt`
 * `common/opinion_modifiers/opinion_modifiers.txt`
-* `common/proposal_types/00_proposal_types.txt`
 * `common/themes/00_themes.txt`
 * `compound_settings.txt`
 * `content_source/map_objects/generators/african_farms_generator.txt`
