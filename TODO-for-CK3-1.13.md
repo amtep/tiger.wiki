@@ -9,6 +9,5 @@ New directories:
 * `common/decision_group_types`
 * `common/domiciles/buildings` and `common/domiciles/types`
 * `common/house_power_bonus`
-* `common/message_filter_types`
 * `common/portrait_types`
 * `common/succession_appointment`
