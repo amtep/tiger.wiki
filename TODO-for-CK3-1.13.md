@@ -1,5 +1,4 @@
 Changed info files:
-* `common/flavorization`
 * `common/focuses`
 * `common/governments`
 
