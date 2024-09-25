@@ -11,6 +11,5 @@ New directories:
 * `common/house_power_bonus`
 * `common/message_filter_types`
 * `common/portrait_types`
-* `common/schemes` reorganization
 * `common/succession_appointment`
 * `common/task_contracts`
