@@ -12,4 +12,3 @@ New directories:
 * `common/message_filter_types`
 * `common/portrait_types`
 * `common/succession_appointment`
-* `common/task_contracts`
