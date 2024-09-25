@@ -1,5 +1,4 @@
 Changed info files:
-* `common/focuses`
 * `common/governments`
 
 New directories:
