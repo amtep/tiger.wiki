@@ -1,6 +1,3 @@
-Changed info files:
-* `common/governments`
-
 New directories:
 * `common/bookmarks/challenge_characters`
 * `common/decision_group_types`
