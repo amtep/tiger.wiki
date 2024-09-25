@@ -2,7 +2,6 @@ Changed info files:
 * `common/flavorization`
 * `common/focuses`
 * `common/governments`
-* `common/story_cycles`
 
 New directories:
 * `common/bookmarks/challenge_characters`
