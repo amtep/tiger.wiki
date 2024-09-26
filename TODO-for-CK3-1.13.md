@@ -1,3 +1,5 @@
 New directories:
 * `common/portrait_types`
-* `gfx/portraits/trait_portrait_modifiers`
+
+Changes:
+* animations use portrait type instead of male/female/boy/girl
