@@ -1,5 +1,4 @@
 New directories:
-* `common/bookmarks/challenge_characters`
 * `common/domiciles/buildings` and `common/domiciles/types`
 * `common/house_power_bonus`
 * `common/portrait_types`
