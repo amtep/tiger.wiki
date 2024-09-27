@@ -25,7 +25,7 @@ Note that `ck3-tiger`, `vic3-tiger`, `imperator-tiger`, `tiger-bin-shared` have 
 
 * Include all the `Cargo.toml` and `Cargo.lock` changes
 * Start the commit message with `Version ` followed by the new version
-* Blank line, then the patchlevels of CK3 and Vic3 this version supports (imperator will come later)
+* Blank line, then the patchlevels of CK3, Vic3, and Imperator this version supports
 * Then go through the git log back to the previous patch and list every change that users will want to know about. Feel free to brag a bit. Start each entry with `* ` and separate the entries into sections like "Fix false positives", "Bugfixes", "Features", "Performance", "Other", and whatever else seems appropriate. Don't worry too much about what goes where; in particular, bugfixes can be hard to tell apart from false positive fixes.
 * Try to add `ck3:` or `vic3:` or `imperator:` before each entry where relevant, so that users who only care about one of the games can pick those out.
 
