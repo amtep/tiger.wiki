@@ -6,6 +6,11 @@
 
 ## Features
 
+* localization can escape quotes in macros `$foo|q$` (need to verify how escaping is done)
+* script values support `switch`
+* in character interactions, `icon` can be a block with a trigger
+* missing effect localizations seem to have a default, where the `{key}_global` or `{key}_first` loca is used
+* the `reader_export` features
 * In create_character, verify that faith, culture and gender are set in some way. (Could be in the template, or via a randomization key)
 * In actions, check for duplicate events in the event tables
 * When running vic3-tiger, and the mod dir is not found, and current directory is a mod, suggest `vic3-tiger .`
