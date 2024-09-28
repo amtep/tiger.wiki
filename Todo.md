@@ -3,12 +3,13 @@
 ## False positives
 
 * `GetScriptValueBreakdown` is a new macro in `data_binding` with CK3 1.10, but it's also a defined promote and function for `TopScope`. Need to verify which one wins in-game, and whether it depends on the number of arguments, and fix tiger to behave the same way.
+* in character interactions, `icon` can be a block with a trigger
+* `any_succession_appointment_investors` can have a `value` field
 
 ## Features
 
 * localization can escape quotes in macros `$foo|q$` (need to verify how escaping is done)
 * script values support `switch`
-* in character interactions, `icon` can be a block with a trigger
 * missing effect localizations seem to have a default, where the `{key}_global` or `{key}_first` loca is used
 * the `reader_export` features
 * In create_character, verify that faith, culture and gender are set in some way. (Could be in the template, or via a randomization key)
