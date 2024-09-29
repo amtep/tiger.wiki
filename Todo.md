@@ -6,6 +6,7 @@
 
 ## Features
 
+* localization icons can have the format `@aptitude:5:inherit_color!` where it refers to a file `aptitude_icons.dds`
 * localization can escape quotes in macros `$foo|q$` (need to verify how escaping is done
 * missing effect localizations seem to have a default, where the `{key}_global` or `{key}_first` loca is used
 * the `reader_export` features
