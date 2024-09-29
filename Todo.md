@@ -8,8 +8,7 @@
 
 ## Features
 
-* localization can escape quotes in macros `$foo|q$` (need to verify how escaping is done)
-* script values support `switch`
+* localization can escape quotes in macros `$foo|q$` (need to verify how escaping is done
 * missing effect localizations seem to have a default, where the `{key}_global` or `{key}_first` loca is used
 * the `reader_export` features
 * In create_character, verify that faith, culture and gender are set in some way. (Could be in the template, or via a randomization key)
