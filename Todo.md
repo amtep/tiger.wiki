@@ -19,7 +19,7 @@
 * ck3: cultural parameters are localized with `cultural_parameter_{key}` but the key is lowercased
 * vic3: `state_building_$BUILDING$_max_level_add` modifiers should be dynamic based on which buildings have `has_max_level`
 * Do some checks on variable names: don't allow `.` or `:`
-* it seems `after` doesn't get executed if there's no `option` (common in hidden events)
+* `after` doesn't get executed if there's no `option` (common in hidden events)
 * conf setting for --unused
 * `good = yes` is only for genetic traits
 * gui: "Duplicate children with the same name override previous widgets."
