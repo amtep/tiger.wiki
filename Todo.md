@@ -4,6 +4,7 @@
 
 * `GetScriptValueBreakdown` is a new macro in `data_binding` with CK3 1.10, but it's also a defined promote and function for `TopScope`. Need to verify which one wins in-game, and whether it depends on the number of arguments, and fix tiger to behave the same way.
 * Don't warn for unexpected `[` in `@dynasty_house_unity_[HouseUnityStage.GetKey]!`
+* `squared_distance(prev.capital_province)` uses the wrong scope for `prev`
 
 ## Features
 
