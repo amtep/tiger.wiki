@@ -1,6 +1,7 @@
 Ideas for potential checks
 
 ## General
+* calculate the possible output range of script values, so that they can be warned about, similar to `vd.numeric_range`. Of course it's not always possible to calculate the range, especially with nested script values.
 * `root.set_variable` doesn't work; an effect can't be chained to a scope. Suggest `root = { set_variable ... }` instead of just complaining about unknown token.
 * Some code (in scripted_lists and in lifestyles) is not allowed to use scripted content in its triggers
 * When using a scripted trigger in an effect, don't just say unknown token. Say this is a trigger and it should be in a limit field.
