@@ -8,6 +8,7 @@
 
 ## Features
 
+* In run_interaction, at least one of execute_threshold and send_threshold should be set.
 * localization icons can have the format `@aptitude:5:inherit_color!` where the aptitude icon definition declares a framesize but not a frame
 * localization can escape quotes in macros `$foo|q$` (need to verify how escaping is done
 * missing effect localizations seem to have a default, where the `{key}_global` or `{key}_first` loca is used
