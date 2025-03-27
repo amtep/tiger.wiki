@@ -17,7 +17,6 @@
 * When running vic3-tiger, and the mod dir is not found, and current directory is a mod, suggest `vic3-tiger .`
 * In add_track_xp, check that the trait actually has a track, and that the "track" field is there if it has multiple tracks
 * Fetch the game version number from `launcher/launcher-settings.json` and warn if tiger's version doesn't match. (Don't consider the patchlevel though)
-* `after` doesn't get executed if there's no `option` (common in hidden events)
 * conf setting for --unused
 * `good = yes` is only for genetic traits
 * gui: "Duplicate children with the same name override previous widgets."
