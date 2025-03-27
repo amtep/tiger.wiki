@@ -18,7 +18,6 @@
 * In add_track_xp, check that the trait actually has a track, and that the "track" field is there if it has multiple tracks
 * Fetch the game version number from `launcher/launcher-settings.json` and warn if tiger's version doesn't match. (Don't consider the patchlevel though)
 * ck3: cultural parameters are localized with `cultural_parameter_{key}` but the key is lowercased
-* Do some checks on variable names: don't allow `.` or `:`
 * `after` doesn't get executed if there's no `option` (common in hidden events)
 * conf setting for --unused
 * `good = yes` is only for genetic traits
