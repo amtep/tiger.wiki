@@ -4,6 +4,7 @@
 * [Readme](https://github.com/amtep/ck3-tiger#readme)
 * [Output filtering guide](https://github.com/amtep/ck3-tiger/blob/main/filter.md)
 * [[JSON output format]]
+* [[Annotating your mod]]
 
 ### Programming documentation
 * [[Overview for coders]]
