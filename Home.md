@@ -1,4 +1,4 @@
-# Welcome to the ck3-tiger wiki!
+# Welcome to the Tiger Validator wiki!
 
 ## Documentation
 * [Readme](https://github.com/amtep/ck3-tiger#readme)
