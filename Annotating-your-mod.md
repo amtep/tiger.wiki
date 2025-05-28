@@ -39,6 +39,7 @@ Or narrow it down to reports containing specific text in their messages:
 If you want to specify multiple things between the parentheses, separate them by commas:
 
 ```#tiger-ignore(block, key=duplicate-item)```
+
 ```#tiger-ignore(file, key=missing-item, text="script value")```
 
 ## File types
