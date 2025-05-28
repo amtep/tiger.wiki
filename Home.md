@@ -2,9 +2,9 @@
 
 ## Documentation
 * [Readme](https://github.com/amtep/ck3-tiger#readme)
-* [Output filtering guide](https://github.com/amtep/ck3-tiger/blob/main/filter.md)
+* [Output filtering guide](https://github.com/amtep/tiger/blob/main/filter.md)
 * [[JSON output format]]
-* [[Annotating your mod]]
+* [Annotating your mod](https://github.com/amtep/tiger/blob/main/annotations.md)
 
 ### Programming documentation
 * [[Overview for coders]]
