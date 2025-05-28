@@ -11,7 +11,7 @@
 * [[Coding style]]
 * [[Updating to new game versions]]
 * [[Making a new release]]
-* [Documented APIs](https://amtep.github.io/tiger/tiger_lib/)
+* [Module documentation](https://amtep.github.io/tiger/tiger_lib/)
 
 ## Notes about future development
 Many of the Todo and Ideas items would be good starting points for new contributors.
