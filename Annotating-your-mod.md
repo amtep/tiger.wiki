@@ -42,6 +42,10 @@ If you want to specify multiple things between the parentheses, separate them by
 
 ```#tiger-ignore(file, key=missing-item, text="script value")```
 
+If you specify both key and text, reports that match both of them are suppressed.
+
+You can only specify one key and one text value. If you want to suppress multiple, do it with multiple `tiger-ignore` directives.
+
 ## File types
 
 The directives above will work in script files, gui files, and localization files.
