@@ -7,8 +7,6 @@
 
 ## Features
 
-* mention submod loading in the README
-* "you can use script values for size when creating an army through spawn_army but not when using create_regiment"
 * Warn about `random_list` in `send_interface_message`, because the message performs one roll and the execution performs another
 * In run_interaction, at least one of execute_threshold and send_threshold should be set.
 * localization icons can have the format `@aptitude:5:inherit_color!` where the aptitude icon definition declares a framesize but not a frame
