@@ -92,3 +92,10 @@ Any new directories should be noted, because they show a need for new `data` mod
 1. `git show on_actions.log` and look for changes to the ones with `From Code: Yes`
 2. Look up each of the changed ones in the game files, to find the comments explaining which scopes are set.
 3. Edit the changes into `src/vic3/tables/on_action.rs`
+
+### Modifiers
+1. `git show modifiers.log` to see what changed.
+2. Edit the changes into `src/vic3/tables/modifs.rs`
+3. Check if changes have already been captured by code in `lookup_modif`.
+4. If necessary, add new patterns there.
+5. Edit the remaining changes into `MODIF_TABLE` and `MODIF_REMOVED_TABLE`
