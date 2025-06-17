@@ -66,4 +66,4 @@ Any new directories should be noted, because they show a need for new `data` mod
 5. Copy the files from the Vic3 `docs/` and `logs/data_types` into your git repository for the logs
 6. Check those files into git.
 7. Edit the new version number into `vic3-tiger/src/lib.rs`
-8. Load the new `data_types` info: `target/release/munch-data-types --game vic3 --logs YOUR_REPO/data_types --out src/vic3/tables/include/`
+8. Load the new `data_types` info: `cargo run -p utils --release --bin munch-data-types -- --game vic3 --logs YOUR_REPO/data_types --out src/vic3/tables/include/`
