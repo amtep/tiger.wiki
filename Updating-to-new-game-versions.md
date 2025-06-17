@@ -59,12 +59,27 @@ Any new directories should be noted, because they show a need for new `data` mod
 
 ## Victoria 3
 
+### Collect files
 1. Open the launcher to make sure the update has been installed. Note the version number in the lower right corner.
 2. Check the new files into git: `git add .` followed by `git commit`. Use the version number as the commit message.
 3. Disable any mods you have active.
 4. Run the game in debug mode and do the following two commands in the console: `script_docs` `dump_data_types`
 5. Copy the files from the Vic3 `docs/` and `logs/data_types` into your git repository for the logs
-6. Check those files into git.
-7. Edit the new version number into `vic3-tiger/src/lib.rs`
-8. Load the new `data_types` info: `cargo run -p utils --release --bin munch-data-types -- --game vic3 --logs YOUR_REPO/data_types --out src/vic3/tables/include/`
-9. Edit `src/vic3/tables/include/data_global_functions.rs` and remove all the `concept_` ones. (TODO: this should be done by the tool)
+6. Copy `logs/event_scopes.log` into the same git repository.
+7. Check those files into git.
+
+### Version
+1. Edit the new version number into `vic3-tiger/src/lib.rs`
+
+### Data types
+1. Load the new `data_types` info: `cargo run -p utils --release --bin munch-data-types -- --game vic3 --logs YOUR_REPO/data_types --out src/vic3/tables/include/`
+2. Edit `src/vic3/tables/include/data_global_functions.rs` and remove all the `concept_` ones. (TODO: this should be done by the tool)
+
+### Event scopes
+1. Use `git show -- event_scopes.log` to compare the old and new scope list.
+2. Edit `src/scopes.rs` and add any new scope types to the vic3 list.
+3. If any were removed, remove them from `src/scopes.rs`. This is rare. It will lead to compilation errors that you will fix later on.
+
+### Event targets
+1. Sort both the old and the new `event_targets.log` files. (TODO: check in this tool)
+2. diff the two logs and note which entries have been added and removed.
