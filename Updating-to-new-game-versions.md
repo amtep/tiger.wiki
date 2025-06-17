@@ -2,6 +2,27 @@
 
 This is a document for developers of `tiger`. Users are not expected to be able to do this.
 
+## git
+
+Keeping the game files in a local git repository is immensely helpful. I use this .gitignore file to filter out big binary files:
+
+Vic3:
+```
+*.bank
+gfx/**/*.dds
+gfx/**/*.bk2
+gfx/**/*.png
+gfx/**/*.mesh
+gfx/**/*.tga
+*.dll
+*.dylib
+soundtrack/
+fonts/**/*.otf
+fonts/**/*.ttf
+```
+
+In addition, keeping the `script_docs` and `dump_data_types` output in a separate git repository is helpful.
+
 ## LAST UPDATED
 
 The source code contains `// LAST UPDATED ...` comments, usually above tables of some kind. These help point at the things that may have to be re-checked or re-tested for new game versions. Ideally, the comment also includes which game is meant and where the information in the table came from.
@@ -32,4 +53,16 @@ The diffs are generally too large to study in detail, but it helps to look at an
 
 I do a `find common -type d` to regenerate the `COMMON_DIRS` table, which is used to warn about files in folders that have the wrong names. I have to manually adjust it to for example remove the directories under `common/decisions/`, which can have multiple subdirectories.
 
-Any new directories should be noted, because they show a need for new `data` modules to load and validate that type of content.
+Any new directories should be noted, because they show a need for new `data` modules to load and validate that type of content.a
+
+# Step by step
+
+## Victoria 3
+
+1. Open the launcher to make sure the update has been installed. Note the version number in the lower right corner.
+2. Check the new files into git: `git add .` followed by `git commit`. Use the version number as the commit message.
+3. Disable any mods you have active.
+4. Run the game in debug mode and do the following two commands in the console: `script_docs` `dump_data_types`
+5. Copy the files from the Vic3 `docs/` and `logs/data_types` into your git repository for the logs
+6. Check those files into git.
+7. ...
