@@ -65,4 +65,4 @@ Any new directories should be noted, because they show a need for new `data` mod
 4. Run the game in debug mode and do the following two commands in the console: `script_docs` `dump_data_types`
 5. Copy the files from the Vic3 `docs/` and `logs/data_types` into your git repository for the logs
 6. Check those files into git.
-7. ...
+7. Edit the new version number into `vic3-tiger/src/lib.rs`
