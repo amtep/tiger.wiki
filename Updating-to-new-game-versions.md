@@ -53,7 +53,7 @@ The diffs are generally too large to study in detail, but it helps to look at an
 
 I do a `find common -type d` to regenerate the `COMMON_DIRS` table, which is used to warn about files in folders that have the wrong names. I have to manually adjust it to for example remove the directories under `common/decisions/`, which can have multiple subdirectories.
 
-Any new directories should be noted, because they show a need for new `data` modules to load and validate that type of content.a
+Any new directories should be noted, because they show a need for new `data` modules to load and validate that type of content.
 
 # Step by step
 
