@@ -82,4 +82,8 @@ Any new directories should be noted, because they show a need for new `data` mod
 
 ### Event targets
 1. Sort both the old and the new `event_targets.log` files. (TODO: check in this tool)
-2. diff the two logs and note which entries have been added and removed.
+2. diff the two logs and note which entries have been added and removed.a
+3. Edit `src/vic3/tables/targets.rs`
+4. Add the new ones to `SCOPE_PREFIX` if they have `Requires Data: yes`, otherwise add them to `SCOPE_TO_SCOPE`.
+5. Add the removed ones to `SCOPE_TO_SCOPE_REMOVED` and remove them from `SCOPE_TO_SCOPE`. (No support for `SCOPE_PREFIX` removals yet).
+6. Note things like changed input and ouput scopes and adjust the tables to match.
