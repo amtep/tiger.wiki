@@ -87,3 +87,8 @@ Any new directories should be noted, because they show a need for new `data` mod
 4. Add the new ones to `SCOPE_PREFIX` if they have `Requires Data: yes`, otherwise add them to `SCOPE_TO_SCOPE`.
 5. Add the removed ones to `SCOPE_TO_SCOPE_REMOVED` and remove them from `SCOPE_TO_SCOPE`. (No support for `SCOPE_PREFIX` removals yet).
 6. Note things like changed input and ouput scopes and adjust the tables to match.
+
+### On Actions
+1. `git show on_actions.log` and look for changes to the ones with `From Code: Yes`
+2. Look up each of the changed ones in the game files, to find the comments explaining which scopes are set.
+3. Edit the changes into `src/vic3/tables/on_action.rs`
