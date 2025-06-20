@@ -99,3 +99,5 @@ Any new directories should be noted, because they show a need for new `data` mod
 3. Check if changes have already been captured by code in `lookup_modif`.
 4. If necessary, add new patterns there.
 5. Edit the remaining changes into `MODIF_TABLE` and `MODIF_REMOVED_TABLE`
+
+## To be continued
