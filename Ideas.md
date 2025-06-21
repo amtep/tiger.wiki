@@ -1,6 +1,7 @@
 Ideas for potential checks
 
 ## General
+* warn about using root in scripted effects/triggers/modifiers and script values when they are not called from root context
 * for the various parameters defined in for example innovations, check that they are used somewhere
 * calculate the possible output range of script values, so that they can be warned about, similar to `vd.numeric_range`. Of course it's not always possible to calculate the range, especially with nested script values.
 * `root.set_variable` doesn't work; an effect can't be chained to a scope. Suggest `root = { set_variable ... }` instead of just complaining about unknown token.
