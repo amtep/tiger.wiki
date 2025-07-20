@@ -7,6 +7,7 @@
 
 ## Features
 
+* Check arguments for GetDefine datafunction
 * Warn about `random_list` in `send_interface_message`, because the message performs one roll and the execution performs another
 * In run_interaction, at least one of execute_threshold and send_threshold should be set.
 * localization icons can have the format `@aptitude:5:inherit_color!` where the aptitude icon definition declares a framesize but not a frame
