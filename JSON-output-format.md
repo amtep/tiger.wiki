@@ -34,6 +34,10 @@ The main error message accompanying this report.
 
 Additional information to explain the message. Is often `null`.
 
+## "wiki"
+
+Link to a relevant wiki page for this error. Is often `null`.
+
 ## "locations"
 
 An array of location dictionaries, each describing one code location relevant to the error. There will always be at least one location.
