@@ -19,6 +19,7 @@ Many of the Todo and Ideas items would be good starting points for new contribut
 * [[Ideas]]
 * [[Big plans]]
 * [[Branches]]
+* [[MacOS]]
 
 ## Contributors
 * List of [Contributors](https://github.com/amtep/ck3-tiger/blob/main/CONTRIBUTORS.md)
