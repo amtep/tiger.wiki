@@ -5,6 +5,17 @@ This is a document for developers of `tiger`. Users are not expected to be able 
 ## git
 
 Keeping the game files in a local git repository is immensely helpful. I use this .gitignore file to filter out big binary files:
+CK3:
+```
+sound/banks
+gfx/**/*.dds
+gfx/**/*.png
+gfx/**/*.mesh
+gfx/**/*.tga
+localization_editor
+*.dll
+*.dylib
+```
 
 Vic3:
 ```
