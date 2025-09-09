@@ -73,7 +73,6 @@ Any new directories should be noted, because they show a need for new `data` mod
 
 ### Data types
 1. Load the new `data_types` info: `cargo run -p utils --release --bin munch-data-types -- --game vic3 --logs YOUR_REPO/data_types --out src/vic3/tables/include/`
-2. Edit `src/vic3/tables/include/data_global_functions.rs` and remove all the `concept_` ones. (TODO: this should be done by the tool)
 
 ### Event scopes
 1. Use `git show -- event_scopes.log` to compare the old and new scope list.
@@ -86,7 +85,7 @@ Any new directories should be noted, because they show a need for new `data` mod
 3. Edit `src/vic3/tables/targets.rs`
 4. Add the new ones to `SCOPE_PREFIX` if they have `Requires Data: yes`, otherwise add them to `SCOPE_TO_SCOPE`.
 5. Add the removed ones to `SCOPE_TO_SCOPE_REMOVED` and remove them from `SCOPE_TO_SCOPE`. (No support for `SCOPE_PREFIX` removals yet).
-6. Note things like changed input and ouput scopes and adjust the tables to match.
+6. Note things like changed input and output scopes and adjust the tables to match.
 
 ### On Actions
 1. `git show on_actions.log` and look for changes to the ones with `From Code: Yes`
@@ -100,4 +99,48 @@ Any new directories should be noted, because they show a need for new `data` mod
 4. If necessary, add new patterns there.
 5. Edit the remaining changes into `MODIF_TABLE` and `MODIF_REMOVED_TABLE`
 
-## To be continued
+### To be continued
+
+## Crusader Kings 3
+
+### Collect files
+1. Open the launcher to make sure the update has been installed. Note the version number in the lower right corner.
+2. Check the new files into git: `git add .` followed by `git commit`. Use the version number as the commit message.
+3. Disable any mods you have active.
+4. Run the game in debug mode and do the following two commands in the console: `script_docs` `dump_data_types`
+5. Copy the relevant files from the CK3 `logs/` and `logs/data_types` into your git repository for the logs. These are: `effects.log`, `event_scopes.log`, `event_targets.log`, `modifiers.log`, `on_actions.log`, `triggers.log`, and everything in `data_types`.
+7. Check those files into git.
+
+### Version
+1. Edit the new version number into `ck3-tiger/src/lib.rs`
+
+### Data types
+1. Load the new `data_types` info: `cargo run -p utils --release --bin munch-data-types -- --game ck3 --logs YOUR_REPO/data_types --out src/ck3/tables/include/`
+
+### Event scopes
+1. Use `git show -- event_scopes.log` to compare the old and new scope list.
+2. Edit `src/scopes.rs` and add any new scope types to the vic3 list.
+3. If any were removed, remove them from `src/scopes.rs`. This is rare. It will lead to compilation errors that you will fix later on.
+
+### Event targets
+1. Sort both the old and the new `event_targets.log` files. (TODO: check in this tool)
+2. diff the two logs and note which entries have been added and removed.
+3. Edit `src/ck3/tables/targets.rs`
+4. Add the new ones to `SCOPE_PREFIX` if they have `Requires Data: yes`, otherwise add them to `SCOPE_TO_SCOPE`.
+5. Add the removed ones to `SCOPE_TO_SCOPE_REMOVED` and remove them from `SCOPE_TO_SCOPE`. (No support for `SCOPE_PREFIX` removals yet).
+6. Note things like changed input and output scopes and adjust the tables to match.
+
+### On Actions
+1. `git show on_actions.log` and look for changes to the ones with `From Code: Yes`
+2. Look up each of the changed ones in the game files, to find the comments explaining which scopes are set.
+3. Edit the changes into `src/ck3/tables/on_action.rs`
+
+### Modifiers
+1. Sort both the old and the new `modifiers.log` files. (TODO: check in this tool)
+2. diff the two logs and note which entries have been added and removed.
+3. Edit `src/ck3/tables/modifs.rs`
+4. Check if changes have already been captured by code in `lookup_modif`.
+5. If necessary, add new patterns there.
+6. Edit the remaining changes into `MODIF_TABLE` and `MODIF_REMOVED_TABLE`
+
+### To be continued
