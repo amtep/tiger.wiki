@@ -40,7 +40,7 @@ The new release will have your latest commit message (the one you made above) as
 
 ## Wait for the release publication on github to succeed
 
-This takes about 5 minutes.
+This takes about 8 minutes.
 
 ## Publish the new versions to `crates.io`
 
