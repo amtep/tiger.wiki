@@ -7,8 +7,6 @@
 
 ## Features
 
-* ck3: validate `gfx/map/flat_map_styles`
-* ck3: validate `gfx/map/table_styles`
 * Examine results of GetDefine datafunction to assign it a return type
 * Warn about `random_list` in `send_interface_message`, because the message performs one roll and the execution performs another
 * In run_interaction, at least one of execute_threshold and send_threshold should be set.
