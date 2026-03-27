@@ -46,6 +46,8 @@ There is a tool `sort-log.py` in the git repo that can do the alphabetic sorting
 
 If there are new `Scopes` types, they need to be updated in several places: the general `Scopes` bitflags, the per-game `scope_from_snake_case` function, and the per-game `display_fmt` function.
 
+There is now a tool `munch-script-docs` in the `utils` crate that can do some of the work. It doesn't detect changes in the scope types or block fields used by triggers or effects, though.
+
 ## `data_types` logs
 
 There is a tool `munch-data-types` (under the `utils` crate) that can read the data_types logs and update the files under `tables::include` for the given game type. After running it you can check its changes and then check those in to git. Especially check that the tool didn't un-do improvements to the table, such as more specific argument types.
