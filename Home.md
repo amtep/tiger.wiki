@@ -5,7 +5,7 @@
 * [Output filtering guide](https://github.com/amtep/tiger/blob/main/filter.md)
 * [[JSON output format]]
 * [Annotating your mod](https://github.com/amtep/tiger/blob/main/annotations.md)
-* [LSP] (Language Server Protocol)
+* [[LSP]] (Language Server Protocol)
 
 ### Programming documentation
 * [[Overview for coders]]
