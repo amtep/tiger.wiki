@@ -21,7 +21,8 @@ cargo build -p tiger-lsp --release
 
 1. Install the [LSP4IJ plugin](https://plugins.jetbrains.com/plugin/23257-lsp4ij)
 <img width="745" height="479" alt="2026-04-05_16 58 51-453176_idea64" src="https://github.com/user-attachments/assets/c953e790-f5ab-45d7-8af6-2cbbb1939dca" />
-<img width="1212" height="721" alt="2026-04-05_16 59 21-b9f250_idea64" src="https://github.com/user-attachments/assets/81d7bcf0-1f87-466f-bbfd-793ce4b78025" />
+<img width="1212" height="386" alt="2026-04-05_17 20 05-1175ed_%pn" src="https://github.com/user-attachments/assets/afc1877c-c2e6-4a7b-8870-6094653b737c" />
+
 
 2. Open the "Language Server Console" and right click to create a new language server
 <img width="883" height="548" alt="2026-04-05_17 01 26-6cb4b8_idea64" src="https://github.com/user-attachments/assets/5c94097f-e741-4247-99b4-a14130a9cc48" />
