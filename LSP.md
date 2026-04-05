@@ -17,6 +17,24 @@ cargo build -p tiger-lsp --release
 
 ## Configuring your editor to use the LSP server
 
+### IntelliJ
+
+1. Install the [LSP4IJ plugin](https://plugins.jetbrains.com/plugin/23257-lsp4ij)
+<img width="745" height="479" alt="2026-04-05_16 58 51-453176_idea64" src="https://github.com/user-attachments/assets/c953e790-f5ab-45d7-8af6-2cbbb1939dca" />
+<img width="1212" height="721" alt="2026-04-05_16 59 21-b9f250_idea64" src="https://github.com/user-attachments/assets/81d7bcf0-1f87-466f-bbfd-793ce4b78025" />
+
+2. Open the "Language Server Console" and right click to create a new language server
+<img width="883" height="548" alt="2026-04-05_17 01 26-6cb4b8_idea64" src="https://github.com/user-attachments/assets/5c94097f-e741-4247-99b4-a14130a9cc48" />
+
+3. Name the server however you want and provide the path to the `tiger-lsp.exe`
+<img width="731" height="591" alt="2026-04-05_17 03 38-4c562e_idea64" src="https://github.com/user-attachments/assets/1ad31d60-a16a-46d8-914a-6a4626357b91" />
+
+4. Under "Mappings" setup which files should be parsed as which language
+- `*.yml` > `pdx-localization`
+<img width="1060" height="310" alt="2026-04-05_17 16 23-5bef79_idea64" src="https://github.com/user-attachments/assets/402a0123-3827-4e3b-b4ea-5acefaafa0e8" />
+
+
+
 ### Helix
 
 1. Copy the executable from `target/release/tiger-lsp` to somewhere in your `PATH`. On linux this could be `$HOME/.local/bin/`.
@@ -38,3 +56,4 @@ file-types = [{glob = "localization/*/*.yml"}, {glob = "localization/*/*/*.yml"}
 game = "ck3"
 ```
 4. Move your cursor to something like `[GetPlayer]` in a localization file, and press SPACE followed by `k`. A small window saying "global promote GetPlayer: Character" should pop up.
+
