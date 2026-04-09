@@ -49,7 +49,7 @@ name = "pdx-localization"
 scope = "source.pdx-localization"
 comment-tokens = "#"
 language-servers = ["tiger-lsp"]
-file-types = [{glob = "localization/*/*.yml"}, {glob = "localization/*/*/*.yml"}]
+file-types = [{glob = "localization/**/*.yml"}]
 ```
 3. Create another `languages.toml` file in your mod that specifies which game the mod is for. On linux, the file would be in `.helix` at the top of your mod.
 ```toml
