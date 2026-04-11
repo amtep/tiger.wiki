@@ -4,6 +4,7 @@ Tiger has a module that can serve as a Language Server Protocol server, which is
 
 Tiger's server is currently quite limited and can perform the following services:
 * Provide info when hovering the mouse over a datatype expression in the localization files.
+* Tab completion for datatype expressions (still missing game concepts and game item name suggestions).
 
 ## Building the LSP server
 
