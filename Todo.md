@@ -1,6 +1,5 @@
 ## LSP
 
-* completion: bugfix: handle Error nodes in the parse result
 * completion: uniquify the completion list before sending
 * completion: add [ and . and possibly , to the trigger characters.
 * completion: suggest game concepts
