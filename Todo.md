@@ -3,7 +3,6 @@
 * completion: fix handling of "empty" expressions like []
 * completion: see if using the itemDetails field gives a better UI experience
   (currently helix only shows the details at the bottom of the screen)
-* completion: add [ and . and possibly , to the trigger characters.
 * completion: suggest game concepts
 * completion: suggest game item names where possible
 * completion: suggest localization keys for macros (also add $ to the trigger characters)
