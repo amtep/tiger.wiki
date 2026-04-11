@@ -1,3 +1,14 @@
+## LSP
+
+* fix parser bug where parsing doesn't always stop at the final double quote
+* completion: uniquify the completion list before sending
+* completion: add [ and . and possibly , to the trigger characters.
+* completion: suggest game concepts
+* completion: suggest game item names where possible
+* completion: suggest localization keys for macros (also add $ to the trigger characters
+  (should probably only suggest keys in the same file, to avoid spamming 250,000)
+* completion: suggest icon names (also add @ to the trigger characters)
+
 ## Bugs
 
 ## False positives
