@@ -1,6 +1,6 @@
 ## LSP
 
-* completion: fix handling of "empty" expressions like []
+* completion: figure out why it doesn't work with intellij
 * completion: see if using the itemDetails field gives a better UI experience
   (currently helix only shows the details at the bottom of the screen)
 * completion: suggest game concepts
